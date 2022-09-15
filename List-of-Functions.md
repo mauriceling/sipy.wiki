@@ -1,30 +1,31 @@
 ## Data Management
-1. let
-   1. be
+1. let (variable assignation)
+   1. be (variable assignation from non-existing variables)
       1. frame [in [[Release 0.1.0 (Giant Turtle)]]]
       1. list [in [[Release 0.1.0 (Giant Turtle)]]]
       1. number [in [[Release 0.1.0 (Giant Turtle)]]]
-1. read
-   1. csv
-   1. excel [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. from (variable assignation from existing variables)
+1. read (read external data files into a variable)
+   1. csv (read data from comma-separated file)
+   1. excel (read data from Microsoft Excel workbook) [in [[Release 0.1.0 (Giant Turtle)]]]
 
 ## Data Analysis
 1. anova
-   1. anova
-   1. kruskal
+   1. 1n (1-way to N-way ANOVA)
+   1. kruskal (Kruskal-Wallis test, which is a non-parametric version of 1-way ANOVA)
    1. mixed
-   1. rm
+   1. rm (repeated measures ANOVA)
    1. welsh
-1. correlate
+1. correlate (correlate between 2 variables)
    1. pearson
    1. kendall
    1. spearman
-1. describe
-   1. kurtosis
-   1. se [in [[Release 0.1.0 (Giant Turtle)]]]
+1. describe (describe the data)
+   1. kurtosis 
+   1. se (sample standard error) [in [[Release 0.1.0 (Giant Turtle)]]]
    1. skew
-   1. stdev [in [[Release 0.1.0 (Giant Turtle)]]]
-   1. variance [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. stdev (sample standard deviation) [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. variance (sample variance) [in [[Release 0.1.0 (Giant Turtle)]]]
 1. mean
    1. arithmetic [in [[Release 0.1.0 (Giant Turtle)]]]
    1. geometric [in [[Release 0.1.0 (Giant Turtle)]]]
@@ -35,15 +36,15 @@
    1. sharpiro
    1. skew
 1. regress
-   1. linear [in [[Release 0.1.0 (Giant Turtle)]]]
-   1. logistic [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. linear (single or multiple linear regression) [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. logistic (logistic regression) [in [[Release 0.1.0 (Giant Turtle)]]]
 1. ttest
-   1. 1s [in [[Release 0.1.0 (Giant Turtle)]]]
-   1. 2se
-   1. 2su
-   1. mwu
-   1. paired
-   1. wilcoxon
+   1. 1s (1-sample t-test) [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. 2se (2-samples / independent samples t-test assuming equal variance)
+   1. 2su (2-samples / independent samples t-test assuming unequal variance)
+   1. mwu (Mann-Whitney U-test, also known as Wilconox rank-sum test; which is a non-parametric version of 2-samples t-test)
+   1. paired (paired / dependent samples t-test)
+   1. wilcoxon (Wilconox signed-rank test, which is a non-parametric version of paired t-test)
 1. variance
    1. barlett
    1. fligner
