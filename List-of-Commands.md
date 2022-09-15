@@ -1,7 +1,7 @@
 This page lists all the commands available and will be available in SiPy. The commands can be categorized as 
-* data management commands (importing / exporting data from external files)
-* data analysis commands (analyzing the data using statistical and machine learning means)
-* platform management commands (commands to show and manage the behaviour of SiPy).
+* [data management commands](https://github.com/mauriceling/sipy/wiki/List-of-Commands#data-management) (importing / exporting data from external files)
+* [data analysis commands](https://github.com/mauriceling/sipy/wiki/List-of-Commands#data-analysis) (analyzing the data using statistical and machine learning means)
+* [platform management commands](https://github.com/mauriceling/sipy/wiki/List-of-Commands#platform-management) (commands to show and manage the behaviour of SiPy).
 
 ## Data Management
 1. let (variable assignation)
