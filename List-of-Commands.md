@@ -14,8 +14,8 @@ This page lists all the commands available and will be available in SiPy. The co
    1. csv (read data from comma-separated file)
    1. excel (read data from Microsoft Excel workbook) [in [[Release 0.1.0 (Giant Turtle)]]]
 
-## [[Data Analysis]]
-1. anova 
+## Data Analysis
+1. [anova](https://github.com/mauriceling/sipy/wiki/data-analysis-anova)
    1. 1n (1-way to N-way ANOVA)
    1. kruskal (Kruskal-Wallis test, which is a non-parametric version of 1-way ANOVA)
    1. mixed
@@ -57,7 +57,7 @@ This page lists all the commands available and will be available in SiPy. The co
 
 ## [[Platform Management]]
 1. show (displaying platform information)
-   1. environment (showing environmental variables] [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. environment (showing environmental variables) [in [[Release 0.1.0 (Giant Turtle)]]]
    1. data (showing data variables) [in [[Release 0.1.0 (Giant Turtle)]]]
    1. history (showing history of command) [in [[Release 0.1.0 (Giant Turtle)]]]
    1. item (showing specific command used and its corresponding results) [in [[Release 0.1.0 (Giant Turtle)]]]
