@@ -1,11 +1,14 @@
-This page lists all the commands 
+This page lists all the commands available and will be available in SiPy. The commands can be categorized as 
+* data management commands (importing / exporting data from external files)
+* data analysis commands (analyzing the data using statistical and machine learning means)
+* platform management commands (commands to show and manage the behaviour of SiPy).
 
 ## Data Management
 1. let (variable assignation)
    1. be (variable assignation from non-existing variables)
-      1. frame [in [[Release 0.1.0 (Giant Turtle)]]]
-      1. list [in [[Release 0.1.0 (Giant Turtle)]]]
-      1. number [in [[Release 0.1.0 (Giant Turtle)]]]
+      1. frame (assembling a data frame / table variable from existing list data) [in [[Release 0.1.0 (Giant Turtle)]]]
+      1. list (assigning variable name to a list / array) [in [[Release 0.1.0 (Giant Turtle)]]]
+      1. number (assigning variable name to a number) [in [[Release 0.1.0 (Giant Turtle)]]]
    1. from (variable assignation from existing variables)
 1. read (read external data files into a variable)
    1. csv (read data from comma-separated file)
