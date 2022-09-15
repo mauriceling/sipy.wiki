@@ -1,0 +1,39 @@
+1. anova 
+   1. 1n (1-way to N-way ANOVA)
+   1. kruskal (Kruskal-Wallis test, which is a non-parametric version of 1-way ANOVA)
+   1. mixed
+   1. rm (repeated measures ANOVA)
+   1. welsh
+1. correlate (correlate between 2 variables)
+   1. pearson
+   1. kendall
+   1. spearman
+1. describe (describe the data)
+   1. kurtosis (sample kurtosis)
+   1. se (sample standard error) [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. skew (sample skew)
+   1. stdev (sample standard deviation) [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. variance (sample variance) [in [[Release 0.1.0 (Giant Turtle)]]]
+1. mean
+   1. arithmetic (arithmetic mean) [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. geometric [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. harmonic [in [[Release 0.1.0 (Giant Turtle)]]]
+1. normality
+   1. jb (Jarque-Bera test)
+   1. kurtosis (normality test based on sample kurtosis) [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. shapiro (Shapiro-Wilk test for normality)
+   1. skew (normality test based on sample skew)
+1. regress
+   1. linear (single or multiple linear regression) [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. logistic (logistic regression) [in [[Release 0.1.0 (Giant Turtle)]]]
+1. ttest
+   1. 1s (1-sample t-test) [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. 2se (2-samples / independent samples t-test assuming equal variance)
+   1. 2su (2-samples / independent samples t-test assuming unequal variance)
+   1. mwu (Mann-Whitney U-test, also known as Wilconox rank-sum test; which is a non-parametric version of 2-samples t-test)
+   1. paired (paired / dependent samples t-test)
+   1. wilcoxon (Wilconox signed-rank test, which is a non-parametric version of paired t-test)
+1. variance
+   1. barlett (Barlett's test)
+   1. fligner (Fligner-Killeen test)
+   1. levene (Levene's test)
