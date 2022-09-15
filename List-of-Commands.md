@@ -1,4 +1,4 @@
-
+This page lists all the commands 
 
 ## Data Management
 1. let (variable assignation)
@@ -12,7 +12,7 @@
    1. excel (read data from Microsoft Excel workbook) [in [[Release 0.1.0 (Giant Turtle)]]]
 
 ## Data Analysis
-1. anova
+1. anova 
    1. 1n (1-way to N-way ANOVA)
    1. kruskal (Kruskal-Wallis test, which is a non-parametric version of 1-way ANOVA)
    1. mixed
@@ -48,14 +48,14 @@
    1. paired (paired / dependent samples t-test)
    1. wilcoxon (Wilconox signed-rank test, which is a non-parametric version of paired t-test)
 1. variance
-   1. barlett
-   1. fligner
-   1. levene
+   1. barlett (Barlett's test)
+   1. fligner (Fligner-Killeen test)
+   1. levene (Levene's test)
 
 ## Platform Management
 1. show (displaying platform information)
-   1. environment [in [[Release 0.1.0 (Giant Turtle)]]]
-   1. data [in [[Release 0.1.0 (Giant Turtle)]]]
-   1. history [in [[Release 0.1.0 (Giant Turtle)]]]
-   1. item [in [[Release 0.1.0 (Giant Turtle)]]]
-   1. modules [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. environment (showing environmental variables] [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. data (showing data variables) [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. history (showing history of command) [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. item (showing specific command used and its corresponding results) [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. modules (showing available modules) [in [[Release 0.1.0 (Giant Turtle)]]]
