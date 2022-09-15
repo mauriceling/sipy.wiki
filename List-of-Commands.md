@@ -62,3 +62,4 @@ This page lists all the commands available and will be available in SiPy. The co
    1. history (showing history of command) [in [[Release 0.1.0 (Giant Turtle)]]]
    1. item (showing specific command used and its corresponding results) [in [[Release 0.1.0 (Giant Turtle)]]]
    1. modules (showing available modules) [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. result (showing results from commands) [in [[Release 0.1.0 (Giant Turtle)]]]
