@@ -24,7 +24,7 @@
    1. se [in [[Release 0.1.0 (Giant Turtle)]]]
    1. skew
    1. stdev [in [[Release 0.1.0 (Giant Turtle)]]]
-   1. variance
+   1. variance [in [[Release 0.1.0 (Giant Turtle)]]]
 1. mean
    1. arithmetic [in [[Release 0.1.0 (Giant Turtle)]]]
    1. geometric [in [[Release 0.1.0 (Giant Turtle)]]]
