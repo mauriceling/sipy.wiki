@@ -33,8 +33,8 @@ This page lists all the commands available and will be available in SiPy. The co
    1. variance (sample variance) [in [[Release 0.1.0 (Giant Turtle)]]]
 1. [mean](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Mean) (Calculate means of data)
    1. arithmetic (arithmetic mean) [in [[Release 0.1.0 (Giant Turtle)]]]
-   1. geometric [in [[Release 0.1.0 (Giant Turtle)]]]
-   1. harmonic [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. geometric (geometric mean) [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. harmonic (harmonic mean) [in [[Release 0.1.0 (Giant Turtle)]]]
 1. [normality](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Normality-Test) (Tests for normality)
    1. jb (Jarque-Bera test)
    1. kurtosis (normality test based on sample kurtosis) [in [[Release 0.1.0 (Giant Turtle)]]]
