@@ -8,7 +8,7 @@
       1. [correlate](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Correlate) (correlate between 2 variables)
       1. [describe](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Describe) (describe the data)
       1. [mean](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Mean)
-      1. [normality]((https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Normality-Test)
+      1. [normality](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Normality-Test)
       1. [regress](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Regression)
       1. [ttest](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-ttest)
       1. [variance](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Variance-Test)
