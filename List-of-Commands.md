@@ -3,7 +3,7 @@ This page lists all the commands available and will be available in SiPy. The co
 * [data analysis commands](https://github.com/mauriceling/sipy/wiki/List-of-Commands#data-analysis) (analyzing the data using statistical and machine learning means)
 * [platform management commands](https://github.com/mauriceling/sipy/wiki/List-of-Commands#platform-management) (commands to show and manage the behaviour of SiPy).
 
-## Data Management
+## [[Data Management]]
 1. let (variable assignation)
    1. be (variable assignation from non-existing variables)
       1. frame (assembling a data frame / table variable from existing list data) [in [[Release 0.1.0 (Giant Turtle)]]]
@@ -14,7 +14,7 @@ This page lists all the commands available and will be available in SiPy. The co
    1. csv (read data from comma-separated file)
    1. excel (read data from Microsoft Excel workbook) [in [[Release 0.1.0 (Giant Turtle)]]]
 
-## Data Analysis
+## [[Data Analysis]]
 1. anova 
    1. 1n (1-way to N-way ANOVA)
    1. kruskal (Kruskal-Wallis test, which is a non-parametric version of 1-way ANOVA)
@@ -55,7 +55,7 @@ This page lists all the commands available and will be available in SiPy. The co
    1. fligner (Fligner-Killeen test)
    1. levene (Levene's test)
 
-## Platform Management
+## [[Platform Management]]
 1. show (displaying platform information)
    1. environment (showing environmental variables] [in [[Release 0.1.0 (Giant Turtle)]]]
    1. data (showing data variables) [in [[Release 0.1.0 (Giant Turtle)]]]
