@@ -3,7 +3,7 @@ Inaugural release planned for 10 October 2022.
 ### Data Management
 1. ```let <variable name> be {dataframe|df|frame|table} <data descriptor>```
 1. ```let <variable_name> be {list|series|tuple|vector} <comma-separated values>```
-1. ```let <variable_name> be {numeric|number|num|integer|int|float|value} <comma-separated values>```
+1. ```let <variable_name> be {numeric|number|num|integer|int|float|value} <value>```
 1. ```read excel <variable_name> from <file_name> <sheet_name>```
 
 ### Data Analysis
