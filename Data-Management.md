@@ -11,25 +11,40 @@ The following commands are implemented:
 ### let: be: frame
 **Purpose:** Assembling a data frame / table variable from existing list data.
 
-**Commands:**
+**Commands:** ```let <variable name> be {dataframe|df|frame|table} <data descriptor>```
 
 **Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
 
+**Example:** x = [1, 2, 3, 4, 5], y = [2, 3, 4, 5, 6], and z is made up of x and y
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let z be dataframe x:x y:y
+```
 ***
 
 ### let: be: list
 **Purpose:** Assigning variable name to a list / array.
 
-**Commands:**
+**Commands:** ```let <variable_name> be {list|series|tuple|vector} <comma-separated values>```
 
 **Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
 
+**Example:** x = [1, 2, 3, 4, 5]
+```
+let x be list 1,2,3,4,5
+```
 ***
 
 ### let: be: number
 **Purpose:** Assigning variable name to a number.
 
-**Commands:**
+**Commands:** ```let <variable_name> be {numeric|number|num|integer|int|float|value} <value>```
+
+**Example:** x = 2
+```
+let x be number 2
+```
 
 **Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
 
