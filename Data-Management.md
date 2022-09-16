@@ -53,6 +53,11 @@ let x be number 2
 ### read: excel
 **Purpose:** Read data from Microsoft Excel workbook.
 
-**Commands:**
+**Commands:** ```read excel <variable_name> from <file_name> <sheet_name>```
 
+**Example:** Import Sheet1 of random_5_samples.xlsx in ./data folder as edata variable
+```
+read excel edata from data/random_5_samples.xlsx Sheet1
+```
+ 
 **Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
