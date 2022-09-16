@@ -1,9 +1,43 @@
-1. let (variable assignation)
-   1. be (variable assignation from non-existing variables)
-      1. frame (assembling a data frame / table variable from existing list data) [in [[Release 0.1.0 (Giant Turtle)]]]
-      1. list (assigning variable name to a list / array) [in [[Release 0.1.0 (Giant Turtle)]]]
-      1. number (assigning variable name to a number) [in [[Release 0.1.0 (Giant Turtle)]]]
-   1. from (variable assignation from existing variables)
-1. read (read external data files into a variable)
-   1. csv (read data from comma-separated file)
-   1. excel (read data from Microsoft Excel workbook) [in [[Release 0.1.0 (Giant Turtle)]]]
+**Overarching purpose:** Commands to assign / import / manipulate / export data in and out of SiPy.
+
+The following commands are implemented:
+1. [let: be: frame]
+1. [let: be: list]
+1. [let: be: number]
+1. [read: excel]
+
+***
+
+### let: be: frame
+**Purpose:** Assembling a data frame / table variable from existing list data.
+
+**Commands:**
+
+**Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
+
+***
+
+### let: be: list
+**Purpose:** Assigning variable name to a list / array.
+
+**Commands:**
+
+**Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
+
+***
+
+### let: be: number
+**Purpose:** Assigning variable name to a number.
+
+**Commands:**
+
+**Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
+
+***
+
+### read: excel
+**Purpose:** Read data from Microsoft Excel workbook.
+
+**Commands:**
+
+**Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
