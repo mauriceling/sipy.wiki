@@ -15,7 +15,7 @@ The following commands are implemented:
 
 **Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
 
-**Example:** x = [1, 2, 3, 4, 5], y = [2, 3, 4, 5, 6], and z is made up of x and y
+**Example:** `x = [1, 2, 3, 4, 5]`, `y = [2, 3, 4, 5, 6]`, and z is made up of x and y
 ```
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
@@ -30,7 +30,7 @@ let z be dataframe x:x y:y
 
 **Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
 
-**Example:** x = [1, 2, 3, 4, 5]
+**Example:** `x = [1, 2, 3, 4, 5]`
 ```
 let x be list 1,2,3,4,5
 ```
@@ -41,7 +41,7 @@ let x be list 1,2,3,4,5
 
 **Commands:** ```let <variable_name> be {numeric|number|num|integer|int|float|value} <value>```
 
-**Example:** x = 2
+**Example:** `x = 2`
 ```
 let x be number 2
 ```
