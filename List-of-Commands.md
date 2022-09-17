@@ -40,7 +40,7 @@ This page lists all the commands available and will be available in SiPy. The co
    1. kurtosis (normality test based on sample kurtosis) [in [[Release 0.1.0 (Giant Turtle)]]]
    1. shapiro (Shapiro-Wilk test for normality)
    1. skew (normality test based on sample skew)
-1. [regress](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Regression) (Relationship between dependent and independent variables)
+1. [regress](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression) (Relationship between dependent and independent variables)
    1. linear (single or multiple linear regression) [in [[Release 0.1.0 (Giant Turtle)]]]
    1. logistic (logistic regression) [in [[Release 0.1.0 (Giant Turtle)]]]
 1. [ttest](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest) (Tests to compare means of 2 samples)
