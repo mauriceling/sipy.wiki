@@ -7,9 +7,18 @@ Inaugural release planned for 10 October 2022.
 1. ```read excel <variable_name> from <file_name> <sheet_name>```
 
 ### Data Analysis
+1. ```describe {kurtosis|kurt} <variable_name>```
+1. ```describe {skew|sk} <variable_name>```
+1. ```describe {stdev|stdev.s|s|sd} <variable_name>```
+1. ```describe se <variable_name>```
+1. ```describe {var|var.s} <variable_name>```
 1. ```mean {arithmetic|amean|average|avg|mean} <variable_name>```
 1. ```mean {geometric|gmean|geo} <variable_name>```
 1. ```mean {harmonic|hmean|harm} <variable_name>```
+1. ```normality kurtosis <variable_name>```
+1. ```normality {jarquebera|jb} <variable_name>```
+1. ```normality {shapirowilk|sw} <variable_name>```
+1. ```normality {skewtest|sk} <variable_name>```
 1. ```regress linear <dependent variable name> <independent variable name> [False for intercept=0]```
 1. ```regress logistic <dependent variable name> <independent variable name>```
 
