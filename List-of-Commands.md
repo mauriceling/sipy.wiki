@@ -26,9 +26,9 @@ This page lists all the commands available and will be available in SiPy. The co
    1. kendall
    1. spearman
 1. [describe](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Describe) (Describe the data)
-   1. kurtosis (sample kurtosis)
+   1. kurtosis (sample kurtosis) [in [[Release 0.1.0 (Giant Turtle)]]]
    1. se (sample standard error) [in [[Release 0.1.0 (Giant Turtle)]]]
-   1. skew (sample skew)
+   1. skew (sample skew) [in [[Release 0.1.0 (Giant Turtle)]]]
    1. stdev (sample standard deviation) [in [[Release 0.1.0 (Giant Turtle)]]]
    1. variance (sample variance) [in [[Release 0.1.0 (Giant Turtle)]]]
 1. [mean](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Mean) (Calculate means of data)
@@ -36,10 +36,10 @@ This page lists all the commands available and will be available in SiPy. The co
    1. geometric (geometric mean) [in [[Release 0.1.0 (Giant Turtle)]]]
    1. harmonic (harmonic mean) [in [[Release 0.1.0 (Giant Turtle)]]]
 1. [normality](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Normality-Test) (Tests for normality)
-   1. jb (Jarque-Bera test)
+   1. jb (Jarque-Bera test) [in [[Release 0.1.0 (Giant Turtle)]]]
    1. kurtosis (normality test based on sample kurtosis) [in [[Release 0.1.0 (Giant Turtle)]]]
-   1. shapiro (Shapiro-Wilk test for normality)
-   1. skew (normality test based on sample skew)
+   1. shapiro (Shapiro-Wilk test for normality) [in [[Release 0.1.0 (Giant Turtle)]]]
+   1. skew (normality test based on sample skew) [in [[Release 0.1.0 (Giant Turtle)]]]
 1. [regress](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression) (Relationship between dependent and independent variables)
    1. linear (single or multiple linear regression) [in [[Release 0.1.0 (Giant Turtle)]]]
    1. logistic (logistic regression) [in [[Release 0.1.0 (Giant Turtle)]]]
