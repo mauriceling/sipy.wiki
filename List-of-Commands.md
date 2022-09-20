@@ -16,9 +16,10 @@ This page lists all the commands available and will be available in SiPy. The co
 
 ## Data Analysis
 1. [anova](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ANOVA) (Tests to compare means of 2 or more samples)
-   1. 1way (1-way to N-way ANOVA)
+   1. 1way (1-way ANOVA)
    1. kruskal (Kruskal-Wallis test, which is a non-parametric version of 1-way ANOVA)
    1. mixed
+   1. nway (N-way ANOVA)
    1. rm (repeated measures ANOVA)
    1. welsh
 1. [correlate](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Correlate) (Correlate between 2 variables)
