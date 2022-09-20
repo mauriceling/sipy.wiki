@@ -10,7 +10,7 @@ The following means are implemented:
 
 ***
 
-###  1s (1-sample t-test)
+### 1s (1-sample t-test)
 **Purpose:** Determine whether the sample originates from a population with a specific population mean. $H_o: \mu = 5$ assuming the population mean is 5. 
 
 **Commands:** 
@@ -28,7 +28,7 @@ ttest 1s list x 4
 
 ***
 
-###  2se (2-samples / independent samples t-test assuming equal variance)
+### 2se (2-samples / independent samples t-test assuming equal variance)
 **Purpose:** Determine whether the 2 sample (A and B) originates from the same population using 2-samples t-test assuming equal variance. $H_o: \mu_A = \mu_B$. 
 
 **Commands:** 
@@ -47,7 +47,7 @@ ttest 2se list x y
 
 ***
 
-###  2su (2-samples / independent samples t-test assuming unequal variance)
+### 2su (2-samples / independent samples t-test assuming unequal variance)
 **Purpose:** Determine whether the 2 sample (A and B) originates from the same population using 2-samples t-test assuming unequal variance. $H_o: \mu_A = \mu_B$. 
 
 **Commands:** 
@@ -66,7 +66,23 @@ ttest 2su list x y
 
 ***
 
-###  paired (paired / dependent samples t-test)
+### mwu (Mann-Whitney U-test)
+**Purpose:** 
+
+**Commands:** 
+* ``````
+
+**Examples:**
+* t-test from list of values
+```
+
+```
+
+**Implementation:** 
+
+***
+
+### paired (paired / dependent samples t-test)
 **Purpose:** Determine whether is there significant differences between the 2 paired sample (A and B). $H_o: \mu_difference = 0$. 
 
 **Commands:** 
@@ -82,3 +98,19 @@ ttest paired list x y
 
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
+
+***
+
+### wilcoxon (Wilconox signed-rank test)
+**Purpose:** 
+
+**Commands:** 
+* ``````
+
+**Examples:**
+* t-test from list of values
+```
+
+```
+
+**Implementation:** 
