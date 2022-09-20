@@ -1,0 +1,81 @@
+**Overarching purpose:** Compare means between 2 samples, or determine whether the 2 samples originate from the same population.
+
+The following means are implemented:
+1. [1s (1-sample t-test)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#1s-1-sample-t-test)
+1. [2se (2-samples / independent samples t-test assuming equal variance)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#2se-2-samples--independent-samples-t-test-assuming-equal-variance)
+1. [2su (2-samples / independent samples t-test assuming unequal variance)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#2su-2-samples--independent-samples-t-test-assuming-unequal-variance)
+1. mwu (Mann-Whitney U-test, also known as Wilconox rank-sum test; which is a non-parametric version of 2-samples t-test)
+1. paired (paired / dependent samples t-test)
+1. wilcoxon (Wilconox signed-rank test, which is a non-parametric version of paired t-test)
+
+***
+
+###  1s (1-sample t-test)
+**Purpose:** Determine whether the sample originates from a population with a specific population mean. $H_o: \mu = 5$ assuming the population mean is 5. 
+
+**Commands:** 
+* ```ttest 1s {list|series|tuple|vector} <variable name> <population mean>```
+
+**Examples:**
+* t-test from list of values
+```
+let x be list 2,3,4,5,6,7,8,9
+ttest 1s list x 4
+```
+
+**Implementation:** 
+* Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
+
+***
+
+###  2se (2-samples / independent samples t-test assuming equal variance)
+**Purpose:** Determine whether the 2 sample (A and B) originates from the same population using 2-samples t-test assuming equal variance. $H_o: \mu_A = \mu_B$. 
+
+**Commands:** 
+* ```ttest 2se {list|series|tuple|vector} <variable name A> <variable name B>```
+
+**Examples:**
+* t-test from list of values
+```
+let x be list 2,3,4,5,6,7,8,9
+let y be list 3,4,5,6,7,8,9,10
+ttest 2se list x y
+```
+
+**Implementation:** 
+* Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
+
+***
+
+###  2su (2-samples / independent samples t-test assuming unequal variance)
+**Purpose:** Determine whether the 2 sample (A and B) originates from the same population using 2-samples t-test assuming unequal variance. $H_o: \mu_A = \mu_B$. 
+
+**Commands:** 
+* ```ttest 2su {list|series|tuple|vector} <variable name A> <variable name B>```
+
+**Examples:**
+* t-test from list of values
+```
+let x be list 2,3,4,5,6,7,8,9
+let y be list 3,4,5,6,7,8,9,10
+ttest 2su list x y
+```
+
+**Implementation:** 
+* Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
+
+***
+
+###  paired (paired / dependent samples t-test)
+**Purpose:** Determine whether is there significant differences between the 2 paired sample (A and B). $H_o: \mu_difference = 0$. 
+
+**Commands:** 
+* ```ttest paired {list|series|tuple|vector} <variable name A> <variable name B>```
+
+**Examples:**
+* t-test from list of values
+```
+let x be list 2,3,4,5,6,7,8,9
+let y be list 3,4,5,6,7,8,9,10
+ttest paired list x y
+```
