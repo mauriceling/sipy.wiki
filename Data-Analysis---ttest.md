@@ -109,6 +109,7 @@ ttest paired list x y
 
 **Examples:**
 * t-test from list of values
-``````
+```
+```
 
 **Implementation:** 
