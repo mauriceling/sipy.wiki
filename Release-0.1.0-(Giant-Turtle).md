@@ -21,6 +21,10 @@ Inaugural release planned for 10 October 2022.
 1. ```normality {skewtest|sk} <variable_name>```
 1. ```regress linear <dependent variable name> <independent variable name> [False for intercept=0]```
 1. ```regress logistic <dependent variable name> <independent variable name>```
+1. ```ttest 1s {list|series|tuple|vector} <variable name> <population mean>```
+1. ```ttest 2se {list|series|tuple|vector} <variable name A> <variable name B>```
+1. ```ttest 2su {list|series|tuple|vector} <variable name A> <variable name B>```
+1. ```ttest paired {list|series|tuple|vector} <variable name A> <variable name B>```
 
 ### Platform Management
 1. ```show {environment|env|e}```
