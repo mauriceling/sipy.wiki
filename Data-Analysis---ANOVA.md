@@ -18,7 +18,8 @@ The following means are implemented:
 
 **Examples:**
 * ANOVA from list of values
-``````
+```
+```
 
 **Implementation:** 
 
@@ -32,7 +33,8 @@ The following means are implemented:
 
 **Examples:**
 * ANOVA from list of values
-``````
+```
+```
 
 **Implementation:** 
 
@@ -46,7 +48,8 @@ The following means are implemented:
 
 **Examples:**
 * ANOVA from list of values
-``````
+```
+```
 
 **Implementation:** 
 
@@ -60,7 +63,8 @@ The following means are implemented:
 
 **Examples:**
 * ANOVA from list of values
-``````
+```
+```
 
 **Implementation:** 
 
@@ -74,7 +78,8 @@ The following means are implemented:
 
 **Examples:**
 * ANOVA from list of values
-``````
+```
+```
 
 **Implementation:** 
 
@@ -88,6 +93,7 @@ The following means are implemented:
 
 **Examples:**
 * ANOVA from list of values
-``````
+```
+```
 
 **Implementation:** 
