@@ -7,6 +7,7 @@ Inaugural release planned for 10 October 2022.
 1. ```read excel <variable_name> from <file_name> <sheet_name>```
 
 ### Data Analysis
+1. ```anova 1way {list|series|tuple|vector} <variable name 1> <variable name 2> ... <variable name N>```
 1. ```describe {kurtosis|kurt} <variable_name>```
 1. ```describe {skew|sk} <variable_name>```
 1. ```describe {stdev|stdev.s|s|sd} <variable_name>```
