@@ -3,7 +3,7 @@
 The following means are implemented:
 1. [bartlett (Bartlett's test)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Variance-Test#bartlett-bartletts-test)
 1. [fligner (Fligner-Killeen's test)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Variance-Test#fligner-fligner-killeens-test)
-1. [levene (Levene's test)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Variance-Test#levene-levene-test)
+1. [levene (Levene's test)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Variance-Test#levene-levenes-test)
 
 ***
 
