@@ -19,7 +19,7 @@ The following means are implemented:
 let X1 be list 1,2,3,4,5,6
 let X2 be list 2,3,4,5,6,7
 let X3 be list 3,4,5,6,7,8
-variance bartlett  list X1 X2 X3
+variance bartlett list X1 X2 X3
 ```
 
 **Implementation:** 
@@ -39,7 +39,7 @@ variance bartlett  list X1 X2 X3
 let X1 be list 1,2,3,4,5,6
 let X2 be list 2,3,4,5,6,7
 let X3 be list 3,4,5,6,7,8
-variance fligner  list X1 X2 X3
+variance fligner list X1 X2 X3
 ```
 
 **Implementation:** 
@@ -59,7 +59,7 @@ variance fligner  list X1 X2 X3
 let X1 be list 1,2,3,4,5,6
 let X2 be list 2,3,4,5,6,7
 let X3 be list 3,4,5,6,7,8
-variance levene  list X1 X2 X3
+variance levene list X1 X2 X3
 ```
 
 **Implementation:** 
