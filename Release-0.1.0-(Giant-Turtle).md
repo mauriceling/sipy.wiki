@@ -26,6 +26,9 @@ Inaugural release planned for 10 October 2022.
 1. ```ttest 2se {list|series|tuple|vector} <variable name A> <variable name B>```
 1. ```ttest 2su {list|series|tuple|vector} <variable name A> <variable name B>```
 1. ```ttest paired {list|series|tuple|vector} <variable name A> <variable name B>```
+1. ```variance bartlett {list|series|tuple|vector} <variable name 1> <variable name 2> ... <variable name N>```
+1. ```variance fligner {list|series|tuple|vector} <variable name 1> <variable name 2> ... <variable name N>```
+1. ```variance levene {list|series|tuple|vector} <variable name 1> <variable name 2> ... <variable name N>```
 
 ### Platform Management
 1. ```show {environment|env|e}```
