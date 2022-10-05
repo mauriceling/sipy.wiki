@@ -5,4 +5,6 @@ Release 0.2.0 (Giant Turtle), on [Pre-Release]
 * [Windows command line application]
 * [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.2.0)
 
-
+**What's New**
+1. Basic graphical user interface
+1. Execution of script files
