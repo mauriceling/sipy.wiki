@@ -7,4 +7,5 @@ Release 0.2.0 (Giant Turtle), on [Pre-Release]
 
 **What's New**
 1. Basic graphical user interface
+1. Merging of script files
 1. Execution of script files
