@@ -28,6 +28,7 @@ ttest 1s list x 4
 ```
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
+let z be dataframe x:x y:y
 ttest 1s dataframe z x 5
 ```
 
