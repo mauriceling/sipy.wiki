@@ -27,7 +27,7 @@ anova 1way list X1 X2 X3
 ```
 
 **Examples:**
-* ANOVA from dataframe
+* ANOVA from dataframe (wide format)
 ```
 let X1 be list 1,2,3,4,5,6
 let X2 be list 2,3,4,5,6,7
