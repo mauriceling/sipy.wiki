@@ -22,9 +22,9 @@ mean arithmetic x
 ***
 
 ### Geometric Mean
-**Purpose:** Calculate the harmonic mean of a given data set.
+**Purpose:** Calculate the geometric mean of a given data set.
 
-**Command:** ```mean {harmonic|hmean|harm} <variable_name>```
+**Command:** ```mean {geometric|gmean|geo} <variable_name>```
 
 **Example:**
 ```
@@ -36,14 +36,14 @@ mean geometric x
 ***
 
 ### Harmonic Mean
-**Purpose:** Calculate the geometric mean of a given data set.
+**Purpose:** Calculate the harmonic mean of a given data set.
 
-**Command:** ```mean {geometric|gmean|geo} <variable_name>```
+**Command:** ```mean {harmonic|hmean|harm} <variable_name>```
 
 **Example:**
 ```
 let x be list 2,3,4,5,6,7,8,9
-mean geometric x
+mean harmonic x
 ```
 
 **Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
