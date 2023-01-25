@@ -15,12 +15,20 @@ The following means are implemented:
 
 **Commands:** 
 * ```ttest 1s {list|series|tuple|vector} <variable name> <population mean>```
+* ```ttest 1s {dataframe|df|frame|table} <variable name> <series name> <population mean>```
 
 **Examples:**
 * t-test from list of values
 ```
 let x be list 2,3,4,5,6,7,8,9
 ttest 1s list x 4
+```
+
+* t-test from values in dataframe
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+ttest 1s dataframe z x 5
 ```
 
 **Implementation:** 
