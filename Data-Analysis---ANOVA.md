@@ -36,6 +36,7 @@ anova 1way dataframe z
 ```
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
+* Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table}
 
 ***
 
