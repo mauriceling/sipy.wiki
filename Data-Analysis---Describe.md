@@ -13,11 +13,15 @@ The following are implemented:
 
 **Purpose:** Calculate the sample kurtosis of a given data set.
 
-**Commands:** 
+**Commands:** ```describe {kurtosis|kurt} <variable name>```
 
 **Example:**
+```
+let x be list 2,3,4,5,6,7,8,9
+describe kurtosis x
+```
 
-**Implementation:**
+**Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
 
 ***
 
@@ -25,9 +29,13 @@ The following are implemented:
 
 **Purpose:** Calculate the sample standard error of a given data set.
 
-**Commands:** 
+**Commands:** ```describe se <variable name>```
 
 **Example:**
+```
+let x be list 2,3,4,5,6,7,8,9
+describe se x
+```
 
 **Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
 
@@ -37,11 +45,15 @@ The following are implemented:
 
 **Purpose:** Calculate the sample skew of a given data set.
 
-**Commands:** 
+**Commands:** ```describe {skew|sk} <variable name>```
 
 **Example:**
+```
+let x be list 2,3,4,5,6,7,8,9
+describe skew x
+```
 
-**Implementation:**
+**Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
 
 ***
 
@@ -49,9 +61,13 @@ The following are implemented:
 
 **Purpose:** Calculate the sample standard deviation of a given data set.
 
-**Commands:** 
+**Commands:** ```describe {stdev|stdev.s|sd|s} <variable name>```
 
 **Example:**
+```
+let x be list 2,3,4,5,6,7,8,9
+describe stdev x
+```
 
 **Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
 
@@ -61,8 +77,12 @@ The following are implemented:
 
 **Purpose:** Calculate the sample variance of a given data set.
 
-**Commands:** 
+**Commands:** ```describe {var|var.s} <variable name>```
 
 **Example:**
+```
+let x be list 2,3,4,5,6,7,8,9
+describe var x
+```
 
 **Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
