@@ -1,11 +1,11 @@
 **Overarching purpose:** Calculate descriptive statistics, other than means, of a given data set.
 
 The following are implemented:
-1. [kurtosis](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Describe#kurtosis)
-1. [se](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Describe#se)
-1. [skew](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Describe#skew)
-1. [stdev](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Describe#stdev)
-1. [variance](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Describe#variance)
+1. [kurtosis](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Describe#kurtosis)
+1. [se](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Describe#se)
+1. [skew](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Describe#skew)
+1. [stdev](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Describe#stdev)
+1. [variance](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Describe#variance)
 
 ***
 
