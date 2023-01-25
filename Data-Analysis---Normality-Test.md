@@ -1,10 +1,10 @@
 **Overarching purpose:** Performs normality test on data to determine whether the data sample originates from a normally distributed population.
 
 The following are implemented:
-1. [kurtosis]
-1. [jarquebera]
-1. [shapirowilk]
-1. [skewtest]
+1. [kurtosis](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Normality-Test#kurtosis)
+1. [jarquebera](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Normality-Test#jarquebera)
+1. [shapirowilk](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Normality-Test#shapirowilk)
+1. [skewtest](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Normality-Test#skewtest)
 
 ***
 
