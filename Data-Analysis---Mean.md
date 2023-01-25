@@ -1,9 +1,9 @@
 **Overarching purpose:** Calculate the mean of a given data set.
 
 The following means are implemented:
-1. [Arithmetic Mean](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Mean#arithmetic-mean)
-2. [Geometric Mean](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Mean#geometric-mean)
-3. [Harmonic Mean](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Mean#harmonic-mean)
+1. [Arithmetic Mean](https://github.com/mauriceling/sipy/wiki/Data-Analysis--Mean#arithmetic-mean)
+2. [Geometric Mean](https://github.com/mauriceling/sipy/wiki/Data-Analysis--Mean#geometric-mean)
+3. [Harmonic Mean](https://github.com/mauriceling/sipy/wiki/Data-Analysis--Mean#harmonic-mean)
 
 ***
 
