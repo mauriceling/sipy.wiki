@@ -1,1 +1,71 @@
-To be done
+**Overarching purpose:** Performs normality test on data to determine whether the data sample originates from a normally distributed population.
+
+The following are implemented:
+1. [kurtosis]
+1. [jarquebera]
+1. [shapirowilk]
+1. [skewtest]
+
+***
+
+### kurtosis
+
+**Purpose:** Evaluate whether the data sample originates from a normally distributed population using kurtosis.
+
+**Commands:** ```normality kurtosis <variable name>```
+
+**Example:**
+```
+let x be list 2,3,4,5,6,7,8,9
+describe kurtosis x
+```
+
+**Implementation:** Since [[Release 0.2.0 (Chicken Rice)]]
+
+***
+
+### jarquebera
+
+**Purpose:** Evaluate whether the data sample originates from a normally distributed population using Jarque Bera test.
+
+**Commands:** ```normality {jarquebera|jb} <variable name>```
+
+**Example:**
+```
+let x be list 2,3,4,5,6,7,8,9
+describe jarquebera x
+```
+
+**Implementation:** Since [[Release 0.2.0 (Chicken Rice)]]
+
+***
+
+### shapirowilk
+
+**Purpose:** Evaluate whether the data sample originates from a normally distributed population using Shapiro-Wilk test.
+
+**Commands:** ```normality {shapirowilk|sw} <variable name>```
+
+**Example:**
+```
+let x be list 2,3,4,5,6,7,8,9
+describe shapirowilk x
+```
+
+**Implementation:** Since [[Release 0.2.0 (Chicken Rice)]]
+
+***
+
+### skew
+
+**Purpose:** Evaluate whether the data sample originates from a normally distributed population using skew.
+
+**Commands:** ```normality skewtest <variable name>```
+
+**Example:**
+```
+let x be list 2,3,4,5,6,7,8,9
+describe skewtest x
+```
+
+**Implementation:** Since [[Release 0.2.0 (Chicken Rice)]]
