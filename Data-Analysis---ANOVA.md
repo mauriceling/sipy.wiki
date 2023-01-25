@@ -15,6 +15,7 @@ The following means are implemented:
 
 **Commands:** 
 * ```anova 1way {list|series|tuple|vector} <variable name 1> <variable name 2> ... <variable name N>```
+* ```anova 1way {dataframe|df|frame|table} <variable name>```
 
 **Examples:**
 * ANOVA from list of values
@@ -25,6 +26,14 @@ let X3 be list 3,4,5,6,7,8
 anova 1way list X1 X2 X3
 ```
 
+**Examples:**
+* ANOVA from dataframe
+```
+let X1 be list 1,2,3,4,5,6
+let X2 be list 2,3,4,5,6,7
+let z be dataframe X1:X1 X2:X2
+anova 1way dataframe z
+```
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
 
