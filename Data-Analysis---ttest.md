@@ -33,6 +33,7 @@ ttest 1s dataframe z x 5
 
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
+* Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table}
 
 ***
 
