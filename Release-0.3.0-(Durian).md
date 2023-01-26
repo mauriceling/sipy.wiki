@@ -1,3 +1,10 @@
+Release 0.3.0 (Chicken Rice), on xxx.
+
+* [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.3.0.zip)
+* [Windows GUI application](https://github.com/mauriceling/sipy/releases/download/v0.3.0/sipy.exe) (Single executable file)
+* [Windows command line application](https://github.com/mauriceling/sipy/releases/download/v0.3.0/sipy_CLI.exe) (Single executable file)
+* [Windows application](https://github.com/mauriceling/sipy/releases/download/v0.3.0/sipy.zip) (Zipped folder containing GUI and command line executable files)
+* [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.3.0)
 
 ### Data Analysis
 * 1-sample t-test on data frame (wide format): ```ttest 1s {dataframe|df|frame|table} wide <variable name> <series name> <population mean>``` 
