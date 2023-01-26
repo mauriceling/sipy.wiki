@@ -17,7 +17,7 @@ The following are implemented:
 **Example:**
 ```
 let x be list 2,3,4,5,6,7,8,9
-describe kurtosis x
+normality kurtosis x
 ```
 
 **Implementation:** Since [[Release 0.2.0 (Chicken Rice)]]
@@ -28,12 +28,14 @@ describe kurtosis x
 
 **Purpose:** Evaluate whether the data sample originates from a normally distributed population using Jarque Bera test.
 
+**Note:** If variable is a data frame, it will perform Jarque Bera test on all values within the data frame.
+
 **Commands:** ```normality {jarquebera|jb} <variable name>```
 
 **Example:**
 ```
 let x be list 2,3,4,5,6,7,8,9
-describe jarquebera x
+normality jarquebera x
 ```
 
 **Implementation:** Since [[Release 0.2.0 (Chicken Rice)]]
@@ -44,12 +46,14 @@ describe jarquebera x
 
 **Purpose:** Evaluate whether the data sample originates from a normally distributed population using Shapiro-Wilk test.
 
+**Note:** If variable is a data frame, it will perform Jarque Bera test on all values within the data frame.
+
 **Commands:** ```normality {shapirowilk|sw} <variable name>```
 
 **Example:**
 ```
 let x be list 2,3,4,5,6,7,8,9
-describe shapirowilk x
+normality shapirowilk x
 ```
 
 **Implementation:** Since [[Release 0.2.0 (Chicken Rice)]]
@@ -65,7 +69,7 @@ describe shapirowilk x
 **Example:**
 ```
 let x be list 2,3,4,5,6,7,8,9
-describe skewtest x
+normality skewtest x
 ```
 
 **Implementation:** Since [[Release 0.2.0 (Chicken Rice)]]
