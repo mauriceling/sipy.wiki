@@ -1,0 +1,16 @@
+
+### Data Analysis
+* 1-sample t-test on data frame (wide format): ```ttest 1s {dataframe|df|frame|table} wide <variable name> <series name> <population mean>``` 
+* 1-way ANOVA on data frame (wide format): ```anova 1way {dataframe|df|frame|table} <variable name>```
+* 2-samples t-test assuming equal variance on data frame (wide format): ```ttest 2se {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
+* 2-samples t-test assuming unequal variance on data frame (wide format): ```ttest 2su {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
+* Bartlett's test on data frame (wide format): ```variance bartlett {dataframe|df|frame|table} wide <variable name>```
+* Fligner-Killeen's test on data frame (wide format): ```variance fligner {dataframe|df|frame|table} wide <variable name>```
+* Levene's test on data frame (wide format): ```variance levene {dataframe|df|frame|table} wide <variable name>```
+* Normality test using kurtosis on data frame (wide format)
+* Normality test using skew on data frame (wide format)
+* Paired t-test assuming equal variance on data frame (wide format): ```ttest paired {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
+* Standard error on data frame (wide format)
+
+### Data Management
+* Extracting a column from data frame into a new variable: ```let <new_variable_name> from {dataframe|df|frame|table} <existing_variable_name> <series name>```
