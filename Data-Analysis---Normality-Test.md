@@ -33,9 +33,18 @@ normality kurtosis x
 **Commands:** ```normality {jarquebera|jb} <variable name>```
 
 **Example:**
+* Jarque Bera test from list
 ```
 let x be list 2,3,4,5,6,7,8,9
 normality jarquebera x
+```
+* Jarque Bera test from data frame
+```
+let X1 be list 1,2,3,4,5,6
+let X2 be list 2,3,4,5,6,7
+let X3 be list 3,4,5,6,7,8
+let z be dataframe X1:X1 X2:X2 X3:X3
+normality jarquebera z
 ```
 
 **Implementation:** Since [[Release 0.2.0 (Chicken Rice)]]
@@ -46,14 +55,23 @@ normality jarquebera x
 
 **Purpose:** Evaluate whether the data sample originates from a normally distributed population using Shapiro-Wilk test.
 
-**Note:** If variable is a data frame, it will perform Jarque Bera test on all values within the data frame.
+**Note:** If variable is a data frame, it will perform Shapiro-Wilk test on all values within the data frame.
 
 **Commands:** ```normality {shapirowilk|sw} <variable name>```
 
 **Example:**
+* Shapiro-Wilk test from list
 ```
 let x be list 2,3,4,5,6,7,8,9
 normality shapirowilk x
+```
+* Shapiro-Wilk test from data frame
+```
+let X1 be list 1,2,3,4,5,6
+let X2 be list 2,3,4,5,6,7
+let X3 be list 3,4,5,6,7,8
+let z be dataframe X1:X1 X2:X2 X3:X3
+normality shapirowilk z
 ```
 
 **Implementation:** Since [[Release 0.2.0 (Chicken Rice)]]
