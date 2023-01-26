@@ -29,11 +29,22 @@ describe kurtosis x
 
 **Purpose:** Calculate the sample standard error of a given data set.
 
+**Note:** If variable is a data frame, it will calculate standard error on all values within the data frame.
+
 **Commands:** ```describe se <variable name>```
 
 **Example:**
+* Standard error from list
 ```
 let x be list 2,3,4,5,6,7,8,9
+describe se x
+```
+* Standard error from data frame
+```
+let X1 be list 1,2,3,4,5,6
+let X2 be list 2,3,4,5,6,7
+let X3 be list 3,4,5,6,7,8
+let z be dataframe X1:X1 X2:X2 X3:X3
 describe se x
 ```
 
