@@ -97,12 +97,25 @@ normality shapirowilk z
 
 **Purpose:** Evaluate whether the data sample originates from a normally distributed population using skew.
 
+**Note:** If variable is a data frame, it will perform skew test on all values within the data frame.
+
 **Commands:** ```normality skewtest <variable name>```
 
 **Example:**
+* Skew test from list
 ```
 let x be list 2,3,4,5,6,7,8,9
 normality skewtest x
 ```
+* Skew test from data frame
+```
+let X1 be list 1,2,3,4,5,6
+let X2 be list 2,3,4,5,6,7
+let X3 be list 3,4,5,6,7,8
+let z be dataframe X1:X1 X2:X2 X3:X3
+normality skewtest z
+```
 
-**Implementation:** Since [[Release 0.2.0 (Chicken Rice)]]
+**Implementation:** 
+* Since [[Release 0.2.0 (Chicken Rice)]] for list
+* Since [[Release 0.3.0 (Durian)]] for dataframe
