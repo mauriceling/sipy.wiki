@@ -15,7 +15,7 @@ The following means are implemented:
 
 **Commands:** 
 * ```ttest 1s {list|series|tuple|vector} <variable name> <population mean>```
-* ```ttest 1s {dataframe|df|frame|table} <variable name> <series name> <population mean>```
+* ```ttest 1s {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
 
 **Examples:**
 * t-test from list of values
@@ -24,17 +24,17 @@ let x be list 2,3,4,5,6,7,8,9
 ttest 1s list x 4
 ```
 
-* t-test from values in dataframe
+* t-test from values in dataframe (wide)
 ```
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
 let z be dataframe x:x y:y
-ttest 1s dataframe z x 5
+ttest 1s dataframe wide z x 5
 ```
 
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
-* Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table}
+* Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table} wide
 
 ***
 
@@ -43,6 +43,7 @@ ttest 1s dataframe z x 5
 
 **Commands:** 
 * ```ttest 2se {list|series|tuple|vector} <variable name A> <variable name B>```
+* ```ttest 2se {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
 
 **Examples:**
 * t-test from list of values
@@ -52,17 +53,17 @@ let y be list 3,4,5,6,7,8,9,10
 ttest 2se list x y
 ```
 
-* t-test from values in dataframe
+* t-test from values in dataframe (wide)
 ```
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
 let z be dataframe x:x y:y
-ttest 2se dataframe z x y
+ttest 2se dataframe wide z x y
 ```
 
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
-* Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table}
+* Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table} wide
 
 ***
 
@@ -71,6 +72,7 @@ ttest 2se dataframe z x y
 
 **Commands:** 
 * ```ttest 2su {list|series|tuple|vector} <variable name A> <variable name B>```
+* ```ttest 2su {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
 
 **Examples:**
 * t-test from list of values
@@ -80,17 +82,17 @@ let y be list 3,4,5,6,7,8,9,10
 ttest 2su list x y
 ```
 
-* t-test from values in dataframe
+* t-test from values in dataframe (wide)
 ```
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
 let z be dataframe x:x y:y
-ttest 2su dataframe z x y
+ttest 2su dataframe wide z x y
 ```
 
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
-* Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table}
+* Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table} wide
 
 ***
 
@@ -115,6 +117,7 @@ ttest 2su dataframe z x y
 
 **Commands:** 
 * ```ttest paired {list|series|tuple|vector} <variable name A> <variable name B>```
+* ```ttest paired {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
 
 **Examples:**
 * t-test from list of values
@@ -124,7 +127,7 @@ let y be list 3,4,5,6,7,8,9,10
 ttest paired list x y
 ```
 
-* t-test from values in dataframe
+* t-test from values in dataframe (wide)
 ```
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
@@ -134,7 +137,7 @@ ttest paired dataframe z x y
 
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
-* Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table}
+* Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table} wide
 
 ***
 
