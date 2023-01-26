@@ -4,6 +4,7 @@ The following commands are implemented:
 1. [let: be: frame](https://github.com/mauriceling/sipy/wiki/Data-Management#let-be-frame)
 1. [let: be: list](https://github.com/mauriceling/sipy/wiki/Data-Management#let-be-list)
 1. [let: be: number](https://github.com/mauriceling/sipy/wiki/Data-Management#let-be-number)
+1. [let: from: frame](https://github.com/mauriceling/sipy/wiki/Data-Management#let-from-frame)
 1. [read: excel](https://github.com/mauriceling/sipy/wiki/Data-Management#read-excel)
 
 ***
@@ -47,6 +48,23 @@ let x be number 2
 ```
 
 **Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
+
+***
+
+### let: from: frame
+**Purpose:** Extract a column from data frame as list.
+
+**Commands:** ```let <new_variable_name> from {dataframe|df|frame|table} <existing_variable_name> <series name>```
+
+**Example:** 
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let z be dataframe x:x y:y
+let k from dataframe z x
+```
+
+**Implementation:** Since [[Release 0.3.0 (Durian)]]
 
 ***
 
