@@ -52,8 +52,17 @@ let y be list 3,4,5,6,7,8,9,10
 ttest 2se list x y
 ```
 
+* t-test from values in dataframe
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let z be dataframe x:x y:y
+ttest 2se dataframe z x y
+```
+
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
+* Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table}
 
 ***
 
@@ -71,8 +80,17 @@ let y be list 3,4,5,6,7,8,9,10
 ttest 2su list x y
 ```
 
+* t-test from values in dataframe
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let z be dataframe x:x y:y
+ttest 2su dataframe z x y
+```
+
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
+* Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table}
 
 ***
 
@@ -106,8 +124,17 @@ let y be list 3,4,5,6,7,8,9,10
 ttest paired list x y
 ```
 
+* t-test from values in dataframe
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let z be dataframe x:x y:y
+ttest paired dataframe z x y
+```
+
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
+* Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table}
 
 ***
 
