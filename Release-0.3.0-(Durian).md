@@ -1,4 +1,4 @@
-Release 0.3.0 (Chicken Rice), on xxx.
+Release 0.3.0 (Durian), on 31 January 2023.
 
 * [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.3.0.zip)
 * [Windows GUI application](https://github.com/mauriceling/sipy/releases/download/v0.3.0/sipy.exe) (Single executable file)
@@ -21,3 +21,4 @@ Release 0.3.0 (Chicken Rice), on xxx.
 
 ### Data Management
 * Extracting a column from data frame into a new variable: ```let <new_variable_name> from {dataframe|df|frame|table} <existing_variable_name> <series name>```
+
