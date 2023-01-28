@@ -22,4 +22,6 @@ Release 0.3.0 (Durian), on 28 January 2023.
 ### Data Management
 * Extracting a column from data frame into a new variable: ```let <new_variable_name> from {dataframe|df|frame|table} <existing_variable_name> <series name>```
 
-**Tidbits:** The code name "Durian" was given by my colleague, Mr. Loh Han Liat. On January 25, 2023; I walked over to his cubicle and asked "Han Liat, what is your favourite food?" With his absolutely confused and tired look, he blurted "durian".
+**Tidbits:** 
+1. The code name "Durian" was given by my colleague, Mr. Loh Han Liat. On January 25, 2023; I walked over to his cubicle and asked "Han Liat, what is your favourite food?" With his absolutely confused and tired look, he blurted "durian".
+1. January 28, 2023 is also [Renri (人日)](https://en.wikipedia.org/wiki/Renri) in Chinese calendar.
