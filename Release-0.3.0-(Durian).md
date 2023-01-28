@@ -1,4 +1,4 @@
-Release 0.3.0 (Durian), on 31 January 2023.
+Release 0.3.0 (Durian), on 28 January 2023.
 
 * [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.3.0.zip)
 * [Windows GUI application](https://github.com/mauriceling/sipy/releases/download/v0.3.0/sipy.exe) (Single executable file)
