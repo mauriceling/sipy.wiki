@@ -24,4 +24,4 @@ Release 0.3.0 (Durian), on 28 January 2023.
 
 **Tidbits:** 
 1. The code name "Durian" was given by my colleague, Mr. Loh Han Liat. On January 25, 2023; I walked over to his cubicle and asked "Han Liat, what is your favourite food?" With his absolutely confused and tired look, he blurted "durian".
-1. January 28, 2023 is also [Renri (人日)](https://en.wikipedia.org/wiki/Renri) in Chinese calendar.
+1. January 28, 2023 is also this year's [Renri (人日)](https://en.wikipedia.org/wiki/Renri) in Chinese calendar.
