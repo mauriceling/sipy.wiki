@@ -120,6 +120,7 @@ ttest mwu dataframe wide z x y
 ```
 
 **Implementation:** 
+* Since [[Release 0.4.0 (Bubble Tea)]]
 
 ***
 
