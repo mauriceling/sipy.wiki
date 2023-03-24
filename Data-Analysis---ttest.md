@@ -4,7 +4,7 @@ The following means are implemented:
 1. [1s (1-sample t-test)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#1s-1-sample-t-test)
 1. [2se (2-samples / independent samples t-test assuming equal variance)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#2se-2-samples--independent-samples-t-test-assuming-equal-variance)
 1. [2su (2-samples / independent samples t-test assuming unequal variance)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#2su-2-samples--independent-samples-t-test-assuming-unequal-variance)
-1. mwu (Mann-Whitney U-test, also known as Wilconox rank-sum test; which is a non-parametric version of 2-samples t-test)
+1. [mwu (Mann-Whitney U-test, also known as Wilconox rank-sum test; which is a non-parametric version of 2-samples t-test)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#mwu-mann-whitney-u-test)
 1. [paired (paired / dependent samples t-test)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#paired-paired--dependent-samples-t-test)
 1. wilcoxon (Wilconox signed-rank test, which is a non-parametric version of paired t-test)
 
