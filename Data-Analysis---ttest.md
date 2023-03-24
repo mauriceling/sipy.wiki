@@ -97,21 +97,21 @@ ttest 2su dataframe wide z x y
 ***
 
 ### mwu (Mann-Whitney U-test)
-**Purpose:** Determine whether the 2 sample (A and B) originates from the same population without assuming normal distribution. Mann-Whitney U-test is a non-parametric equivalent of 2-samples t-test.
+**Purpose:** Determine whether the 2 sample (A and B) originates from the same population without assuming normal distribution. Mann-Whitney U-test is a non-parametric equivalent of 2-samples t-test. Mann-Whitney U-test is also known as Mann–Whitney–Wilcoxon, Wilcoxon rank-sum test, or Wilcoxon–Mann–Whitney test.
 
 **Commands:** 
 * ```ttest mwu {list|series|tuple|vector} <variable name A> <variable name B>```
 * ```ttest mwu {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
 
 **Examples:**
-* t-test from list of values
+* Mann-Whitney U-test from list of values
 ```
 let x be list 2,3,4,5,6,7,8,9
 let y be list 3,4,5,6,7,8,9,10
 ttest mwu list x y
 ```
 
-* t-test from values in dataframe (wide)
+* Mann-Whitney U-test from values in dataframe (wide)
 ```
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
@@ -154,14 +154,27 @@ ttest paired dataframe z x y
 ***
 
 ### wilcoxon (Wilconox signed-rank test)
-**Purpose:** 
+**Purpose:** Determine whether there are significant differences between the 2 paired sample (A and B) without assuming normal distribution. Wilcoxon signed-rank test is a non-parametric equivalent of paired t-test.
 
 **Commands:** 
-* ``````
+* ```ttest wilcoxon {list|series|tuple|vector} <variable name A> <variable name B>```
+* ```ttest wilcoxon {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
 
 **Examples:**
-* t-test from list of values
+* Wilcoxon Signed-Rank test from list of values
 ```
+let x be list 2,3,4,5,6,7,8,9
+let y be list 3,4,5,6,7,8,9,10
+ttest wilcoxon list x y
+```
+
+* Wilcoxon Signed-Rank test from values in dataframe (wide)
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let z be dataframe x:x y:y
+ttest wilcoxon dataframe wide z x y
 ```
 
 **Implementation:** 
+* Since [[Release 0.4.0 (Bubble Tea)]]
