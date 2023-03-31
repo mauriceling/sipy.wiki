@@ -45,7 +45,7 @@ let X1 be list 1,2,3,4,5,6
 let X2 be list 2,3,4,5,6,7
 let X3 be list 3,4,5,6,7,8
 let z be dataframe X1:X1 X2:X2 X3:X3
-describe se x
+describe se z
 ```
 
 **Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
