@@ -13,6 +13,7 @@
       1. [ttest](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest) (Tests to compare means of 2 samples)
       1. [variance](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Variance-Test) (Tests for equality of variances)
    1. [[Platform Management]]: Commands to show and manage the behaviour of SiPy
+1. [[Wide Dataframe vs Long Dataframe]]
 1. [[Releases]]
 1. [Contributor's Code of Conduct](https://github.com/mauriceling/sipy/blob/main/CODE_OF_CONDUCT.md#contributor-covenant-code-of-conduct)
 1. [[Developers and Contributors]]
