@@ -5,7 +5,7 @@ The following means are implemented:
 1. kruskal (Kruskal-Wallis test, which is a non-parametric version of 1-way ANOVA)
 1. mixed
 1. nway (N-way ANOVA)
-1. rm (repeated measures ANOVA)
+1. [rm (repeated measures ANOVA)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ANOVA/_edit#rm-repeated-measures-anova)
 1. welsh
 
 ***
@@ -86,17 +86,22 @@ anova 1way dataframe wide z
 ***
 
 ### rm (repeated measures ANOVA)
-**Purpose:** 
+**Purpose:** Determine whether there are significant differences between repeated measures of the same subjects.
 
 **Commands:** 
-* ``````
+* ```anova rm {dataframe|df|frame|table} wide <variable name>```
 
 **Examples:**
-* ANOVA from list of values
+* 1-way repeated measures ANOVA from dataframe (wide)
 ```
+let X1 be list 1,2,3,4,5,6
+let X2 be list 2,3,4,5,6,7
+let z be dataframe X1:X1 X2:X2
+anova rm dataframe wide z
 ```
 
 **Implementation:** 
+* Since [[Release 0.4.0 (Bubble Tea)]] for 1-way repeated measures ANOVA on {dataframe|df|frame|table} wide 
 
 ***
 
