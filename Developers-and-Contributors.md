@@ -3,4 +3,4 @@
 
 **Developers (in alphabetical order):**
 1. [Mathialagan Mugundhan](https://github.com/Mugu17777777)
-1. [Nicholas TF Tan]((https://github.com/NicholasTTF))
+1. [Nicholas TF Tan](https://github.com/NicholasTTF)
