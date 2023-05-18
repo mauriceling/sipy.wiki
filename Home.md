@@ -18,4 +18,5 @@
 1. [[Releases]]
 1. [Contributor's Code of Conduct](https://github.com/mauriceling/sipy/blob/main/CODE_OF_CONDUCT.md#contributor-covenant-code-of-conduct)
 1. [[Developers and Contributors]]
+1. [Number of Downloads](https://somsubhra.github.io/github-release-stats/?username=mauriceling&repository=sipy&page=1&per_page=10)
 
