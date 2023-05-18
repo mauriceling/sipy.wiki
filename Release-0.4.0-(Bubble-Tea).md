@@ -8,6 +8,14 @@ Release 0.4.0 (Bubble Tea), scheduled.
 
 ### Data Analysis
 * Biweight midcorrelation: ```correlate bicor {list|series|tuple|vector} <variable name> <population mean>``` and ```correlate bicor {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
+* Calculate effect size using area under the curve: ```compute_effsize auc {list|series|tuple|vector} <variable name> <population mean>``` and  ```compute_effsize auc {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
+* Calculate effect size using common language effect size: ```compute_effsize cles {list|series|tuple|vector} <variable name> <population mean>``` and  ```compute_effsize cles {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
+* Calculate effect size using Cohen D: ```compute_effsize cohen {list|series|tuple|vector} <variable name> <population mean>``` and  ```compute_effsize cohen {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
+* Calculate effect size using eta-square: ```compute_effsize eta-square {list|series|tuple|vector} <variable name> <population mean>``` and  ```compute_effsize eta-square {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
+* Calculate effect size using Hedges g: ```compute_effsize hedges {list|series|tuple|vector} <variable name> <population mean>``` and  ```compute_effsize hedges {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
+* Calculate effect size using none: ```compute_effsize none {list|series|tuple|vector} <variable name> <population mean>``` and  ```compute_effsize none {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
+* Calculate effect size using odds ratio: ```compute_effsize odds-ratio {list|series|tuple|vector} <variable name> <population mean>``` and  ```compute_effsize odds-ratio {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
+* Calculate effect size using Pearson correlation coefficient: ```compute_effsize r {list|series|tuple|vector} <variable name> <population mean>``` and  ```compute_effsize r {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
 * Distance Correlation: ```correlate distance {list|series|tuple|vector} <variable name> <population mean>``` and ```correlate distance {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
 * Kendall tau-B correlation: ```correlate kendall {list|series|tuple|vector} <variable name> <population mean>``` and ```correlate kendall {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
 * Mann-Whitney U-test: ```ttest mwu {list|series|tuple|vector} <variable name A> <variable name B>``` and ```ttest mwu {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
