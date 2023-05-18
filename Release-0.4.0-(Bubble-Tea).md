@@ -19,6 +19,7 @@ Release 0.4.0 (Bubble Tea), scheduled.
 * Distance Correlation: ```correlate distance {list|series|tuple|vector} <variable name> <population mean>``` and ```correlate distance {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
 * Kendall tau-B correlation: ```correlate kendall {list|series|tuple|vector} <variable name> <population mean>``` and ```correlate kendall {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
 * Mann-Whitney U-test: ```ttest mwu {list|series|tuple|vector} <variable name A> <variable name B>``` and ```ttest mwu {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
+* One-way repeated measures ANOVA on wide dataframe: ```anova rm {dataframe|df|frame|table} wide <variable name>```
 * Pearson product-moment correlation: ```correlate pearson {list|series|tuple|vector} <variable name> <population mean>``` and ```correlate pearson {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
 * Percent bend correlation: ```correlate percbend {list|series|tuple|vector} <variable name> <population mean>``` and ```correlate percbend {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
 * Skipped correlation: ```correlate skipped {list|series|tuple|vector} <variable name> <population mean>``` and ```correlate skipped {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
