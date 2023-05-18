@@ -1,7 +1,7 @@
 # Statistics in Python (SiPy): Python-Based Statistical Graphical User Interface for R/Python
 
 1. [[Genesis and History]]
-1. [[List of Commands]]
+1. List of Commands
    1. [[Data Management]]: Importing and exporting data from external files
    1. Data Analysis: Analyzing the data using statistical and machine learning means
       1. [anova](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ANOVA) (Tests to compare means of 2 or more sets of observations)
