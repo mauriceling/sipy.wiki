@@ -1,11 +1,11 @@
 **Overarching purpose:** Compare means between 2 or more samples, or determine whether the samples originate from the same population.
 
 The following means are implemented:
-1. [1way (1-way ANOVA)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ANOVA/_edit#1way-1-way-anova)
+1. [1way (1-way ANOVA)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ANOVA#1way-1-way-anova)
 1. kruskal (Kruskal-Wallis test, which is a non-parametric version of 1-way ANOVA)
 1. mixed
 1. nway (N-way ANOVA)
-1. [rm (repeated measures ANOVA)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ANOVA/_edit#rm-repeated-measures-anova)
+1. [rm (repeated measures ANOVA)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ANOVA#rm-repeated-measures-anova)
 1. welsh
 
 ***
