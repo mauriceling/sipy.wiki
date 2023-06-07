@@ -51,7 +51,7 @@ ttest 1s dataframe wide data=z.x mu=5
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
 * Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table} wide
-* Since [[Release 0.5.0]] for keyword arguments 
+* Since [[Release 0.5.0 (Watermelon)]] for keyword arguments 
 
 ***
 
