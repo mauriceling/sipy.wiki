@@ -15,16 +15,24 @@ The following means are implemented:
 
 **Commands:** 
 * ```ttest 1s {list|series|tuple|vector} <variable name> <population mean>```
+* ```ttest 1s {list|series|tuple|vector} data=<variable name> mu=<population mean>```
 * ```ttest 1s {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
+* ```ttest 1s {dataframe|df|frame|table} wide data=<variable name>.<series name> mu=<population mean>```
 
 **Examples:**
-* t-test from list of values
+* t-test from list of values using non-keyword arguments
 ```
 let x be list 2,3,4,5,6,7,8,9
 ttest 1s list x 4
 ```
 
-* t-test from values in dataframe (wide)
+* t-test from list of values using keyword arguments
+```
+let x be list 2,3,4,5,6,7,8,9
+ttest 1s list data=x mu=4
+```
+
+* t-test from values in dataframe (wide) using non-keyword arguments
 ```
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
@@ -32,9 +40,18 @@ let z be dataframe x:x y:y
 ttest 1s dataframe wide z x 5
 ```
 
+* t-test from values in dataframe (wide) using keyword arguments
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let z be dataframe x:x y:y
+ttest 1s dataframe wide data=z.x mu=5
+```
+
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
 * Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table} wide
+* Since [[Release 0.5.0]] for keyword arguments 
 
 ***
 
