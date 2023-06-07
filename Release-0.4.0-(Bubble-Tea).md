@@ -27,4 +27,4 @@ Release 0.4.0 (Bubble Tea), dated 10 June 2023.
 * Wilcoxon Signed-Rank test: ```ttest wilcoxon {list|series|tuple|vector} <variable name A> <variable name B>``` and ```ttest wilcoxon {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
 
 
-**Tidbits:** The code name "Bubble Tea" was given by [Mathialagan Mugundhan](https://github.com/Mugu17777777)
+**Tidbits:** The code name "Bubble Tea" was given by [Mathialagan Mugundhan](https://github.com/Mugu17777777).
