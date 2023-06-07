@@ -1,4 +1,4 @@
-Release 0.4.0 (Bubble Tea), scheduled.
+Release 0.4.0 (Bubble Tea), dated 10 June 2023.
 
 * [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.4.0.zip)
 * [Windows GUI application](https://github.com/mauriceling/sipy/releases/download/v0.4.0/sipy.exe) (Single executable file)
