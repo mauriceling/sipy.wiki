@@ -23,4 +23,12 @@ Release 0.4.0 (Bubble Tea), dated 10 June 2023.
 * ```ttest wilcoxon {list|series|tuple|vector} data=<variable name A>;<variable name B>```
 * ```ttest wilcoxon {dataframe|df|frame|table} wide data=<variable name>.<series name A>;<variable name>.<series name B>```
 
+**Keyword arguments for variance tests (variance):**
+* ```variance bartlett {list|series|tuple|vector} data=<variable name 1>;<variable name 2>; ... ;<variable name N>```
+* ```variance bartlett {dataframe|df|frame|table} wide data=<variable name>```
+* ```variance fligner {list|series|tuple|vector} data=<variable name 1>;<variable name 2>; ... ;<variable name N>```
+* ```variance fligner {dataframe|df|frame|table} wide data=<variable name>```
+* ```variance levene {list|series|tuple|vector} data=<variable name 1>;<variable name 2>; ... ;<variable name N>```
+* ```variance levene {dataframe|df|frame|table} wide data=<variable name>```
+
 **Tidbits:** The code name "Watermelon" was given by [Marcus Chua](https://MarcusChuaTongEn.github.io).
