@@ -1,10 +1,10 @@
 Release 0.4.0 (Bubble Tea), dated 10 June 2023.
 
-* [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.4.0.zip)
-* [Windows GUI application](https://github.com/mauriceling/sipy/releases/download/v0.4.0/sipy.exe) (Single executable file)
-* [Windows command line application](https://github.com/mauriceling/sipy/releases/download/v0.4.0/sipy_CLI.exe) (Single executable file)
-* [Windows application](https://github.com/mauriceling/sipy/releases/download/v0.4.0/sipy.zip) (Zipped folder containing GUI and command line executable files)
-* [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.4.0)
+* [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v.0.4.0.zip)
+* [Windows GUI application](https://github.com/mauriceling/sipy/releases/download/v.0.4.0/sipy.exe) (Single executable file)
+* [Windows command line application](https://github.com/mauriceling/sipy/releases/download/v.0.4.0/sipy_CLI.exe) (Single executable file)
+* [Windows application](https://github.com/mauriceling/sipy/releases/download/v.0.4.0/sipy.zip) (Zipped folder containing GUI and command line executable files)
+* [Release Page](https://github.com/mauriceling/sipy/releases/tag/v.0.4.0)
 
 ### Data Analysis
 * Biweight midcorrelation: ```correlate bicor {list|series|tuple|vector} <variable name> <population mean>``` and ```correlate bicor {dataframe|df|frame|table} wide <variable name> <series name> <population mean>```
