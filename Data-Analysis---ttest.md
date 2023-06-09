@@ -7,7 +7,7 @@ The following means are implemented:
 1. [mwu (Mann-Whitney U-test, also known as Wilconox rank-sum test; which is a non-parametric version of 2-samples t-test)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#mwu-mann-whitney-u-test)
 1. [paired (paired / dependent samples t-test)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#paired-paired--dependent-samples-t-test)
 1. [tost (two one-sided test)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#tost-two-one-sided-test)
-1. [wilcoxon](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#wilconox-signed-rank-test) (Wilconox signed-rank test, which is a non-parametric version of paired t-test)
+1. [wilcoxon](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#wilcoxon-wilconox-signed-rank-test) (Wilconox signed-rank test, which is a non-parametric version of paired t-test)
 
 ***
 
