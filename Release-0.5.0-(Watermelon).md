@@ -23,4 +23,4 @@ Release 0.4.0 (Bubble Tea), dated 10 June 2023.
 * ```ttest wilcoxon {list|series|tuple|vector} data=<variable name A>;<variable name B>```
 * ```ttest wilcoxon {dataframe|df|frame|table} wide data=<variable name>.<series name A>;<variable name>.<series name B>```
 
-Tidbits: The code name "Watermelon" was given by [Marcus Chua](https://MarcusChuaTongEn.github.io).
+**Tidbits:** The code name "Watermelon" was given by [Marcus Chua](https://MarcusChuaTongEn.github.io).
