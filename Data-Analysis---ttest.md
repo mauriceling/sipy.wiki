@@ -60,17 +60,26 @@ ttest 1s dataframe wide data=z.x mu=5
 
 **Commands:** 
 * ```ttest 2se {list|series|tuple|vector} <variable name A> <variable name B>```
+* ```ttest 2se {list|series|tuple|vector} data=<variable name A>;<variable name B>```
 * ```ttest 2se {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
+* ```ttest 2se {dataframe|df|frame|table} wide data=<variable name>.<series name A>;<variable name>.<series name B>```
 
 **Examples:**
-* t-test from list of values
+* t-test from list of values using non-keyword arguments
 ```
 let x be list 2,3,4,5,6,7,8,9
 let y be list 3,4,5,6,7,8,9,10
 ttest 2se list x y
 ```
 
-* t-test from values in dataframe (wide)
+* t-test from list of values using keyword arguments
+```
+let x be list 2,3,4,5,6,7,8,9
+let y be list 3,4,5,6,7,8,9,10
+ttest 2se list data=x;y
+```
+
+* t-test from values in dataframe (wide) using non-keyword arguments
 ```
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
@@ -78,9 +87,18 @@ let z be dataframe x:x y:y
 ttest 2se dataframe wide z x y
 ```
 
+* t-test from values in dataframe (wide) using keyword arguments
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let z be dataframe x:x y:y
+ttest 2se dataframe wide data=z.x;z.y
+```
+
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
 * Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table} wide
+* Since [[Release 0.5.0 (Watermelon)]] for keyword arguments
 
 ***
 
