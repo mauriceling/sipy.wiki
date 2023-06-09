@@ -6,7 +6,8 @@ The following means are implemented:
 1. [2su (2-samples / independent samples t-test assuming unequal variance)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#2su-2-samples--independent-samples-t-test-assuming-unequal-variance)
 1. [mwu (Mann-Whitney U-test, also known as Wilconox rank-sum test; which is a non-parametric version of 2-samples t-test)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#mwu-mann-whitney-u-test)
 1. [paired (paired / dependent samples t-test)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#paired-paired--dependent-samples-t-test)
-1. [wilcoxon](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest/_edit#wilcoxon-wilconox-signed-rank-test) (Wilconox signed-rank test, which is a non-parametric version of paired t-test)
+1. [tost (two one-sided test)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#two-one-sided-test)
+1. [wilcoxon](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest#wilconox-signed-rank-test) (Wilconox signed-rank test, which is a non-parametric version of paired t-test)
 
 ***
 
@@ -107,17 +108,26 @@ ttest 2se dataframe wide data=z.x;z.y
 
 **Commands:** 
 * ```ttest 2su {list|series|tuple|vector} <variable name A> <variable name B>```
+* ```ttest 2su {list|series|tuple|vector} data=<variable name A>;<variable name B>```
 * ```ttest 2su {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
+* ```ttest 2su {dataframe|df|frame|table} wide data=<variable name>.<series name A>;<variable name>.<series name B>```
 
 **Examples:**
-* t-test from list of values
+* t-test from list of values using non-keyword arguments
 ```
 let x be list 2,3,4,5,6,7,8,9
 let y be list 3,4,5,6,7,8,9,10
 ttest 2su list x y
 ```
 
-* t-test from values in dataframe (wide)
+* t-test from list of values using keyword arguments
+```
+let x be list 2,3,4,5,6,7,8,9
+let y be list 3,4,5,6,7,8,9,10
+ttest 2su list data=x;y
+```
+
+* t-test from values in dataframe (wide) using non-keyword arguments
 ```
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
@@ -125,9 +135,18 @@ let z be dataframe x:x y:y
 ttest 2su dataframe wide z x y
 ```
 
+* t-test from values in dataframe (wide) using keyword arguments
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let z be dataframe x:x y:y
+ttest 2su dataframe wide data=z.x;z.y
+```
+
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
 * Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table} wide
+* Since [[Release 0.5.0 (Watermelon)]] for keyword arguments
 
 ***
 
@@ -136,17 +155,26 @@ ttest 2su dataframe wide z x y
 
 **Commands:** 
 * ```ttest mwu {list|series|tuple|vector} <variable name A> <variable name B>```
+* ```ttest mwu {list|series|tuple|vector} data=<variable name A>;<variable name B>```
 * ```ttest mwu {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
+* ```ttest mwu {dataframe|df|frame|table} wide data=<variable name>.<series name A>;<variable name>.<series name B>```
 
 **Examples:**
-* Mann-Whitney U-test from list of values
+* Mann-Whitney U-test from list of values using non-keyword arguments
 ```
 let x be list 2,3,4,5,6,7,8,9
 let y be list 3,4,5,6,7,8,9,10
 ttest mwu list x y
 ```
 
-* Mann-Whitney U-test from values in dataframe (wide)
+* Mann-Whitney U-test from list of values using keyword arguments
+```
+let x be list 2,3,4,5,6,7,8,9
+let y be list 3,4,5,6,7,8,9,10
+ttest mwu list data=x;y
+```
+
+* Mann-Whitney U-test from values in dataframe (wide) using non-keyword arguments
 ```
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
@@ -154,8 +182,17 @@ let z be dataframe x:x y:y
 ttest mwu dataframe wide z x y
 ```
 
+* Mann-Whitney U-test from values in dataframe (wide) using keyword arguments
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let z be dataframe x:x y:y
+ttest mwu dataframe wide data=z.x;z.y
+```
+
 **Implementation:** 
-* Since [[Release 0.4.0 (Bubble Tea)]]
+* Since [[Release 0.4.0 (Bubble Tea)]] for non-keyword arguments
+* Since [[Release 0.5.0 (Watermelon)]] for keyword arguments
 
 ***
 
@@ -164,17 +201,26 @@ ttest mwu dataframe wide z x y
 
 **Commands:** 
 * ```ttest paired {list|series|tuple|vector} <variable name A> <variable name B>```
+* ```ttest paired {list|series|tuple|vector} data=<variable name A>;<variable name B>```
 * ```ttest paired {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
+* ```ttest paired {dataframe|df|frame|table} wide data=<variable name>.<series name A>;<variable name>.<series name B>```
 
 **Examples:**
-* t-test from list of values
+* t-test from list of values using non-keyword arguments
 ```
 let x be list 2,3,4,5,6,7,8,9
 let y be list 3,4,5,6,7,8,9,10
 ttest paired list x y
 ```
 
-* t-test from values in dataframe (wide)
+* t-test from list of values using keyword arguments
+```
+let x be list 2,3,4,5,6,7,8,9
+let y be list 3,4,5,6,7,8,9,10
+ttest paired list data=x;y
+```
+
+* t-test from values in dataframe (wide) using non-keyword arguments
 ```
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
@@ -182,9 +228,63 @@ let z be dataframe x:x y:y
 ttest paired dataframe z x y
 ```
 
+* t-test from values in dataframe (wide) using keyword arguments
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let z be dataframe x:x y:y
+ttest paired dataframe data=z.x;z.y
+```
+
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
 * Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table} wide
+* Since [[Release 0.5.0 (Watermelon)]] for keyword arguments
+
+***
+
+### tost (two one-sided test)
+**Purpose:** Perform two one-sided test for equivalence.
+
+**Commands:** 
+* ```ttest tost {list|series|tuple|vector} <variable name A> <variable name B>```
+* ```ttest tost {list|series|tuple|vector} data=<variable name A>;<variable name B>```
+* ```ttest tost {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
+* ```ttest tost {dataframe|df|frame|table} wide data=<variable name>.<series name A>;<variable name>.<series name B>```
+
+**Examples:**
+* TOST from list of values using non-keyword arguments
+```
+let x be list 2,3,4,5,6,7,8,9
+let y be list 3,4,5,6,7,8,9,10
+ttest tost list x y
+```
+
+* TOST from list of values using keyword arguments
+```
+let x be list 2,3,4,5,6,7,8,9
+let y be list 3,4,5,6,7,8,9,10
+ttest tost list data=x;y
+```
+
+* TOST from values in dataframe (wide) using non-keyword arguments
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let z be dataframe x:x y:y
+ttest tose dataframe wide z x y
+```
+* TOST from values in dataframe (wide) using keyword arguments
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let z be dataframe x:x y:y
+ttest tost dataframe wide data=z.x;z.y
+```
+
+**Implementation:** 
+* Since [[Release 0.4.0 (Bubble Tea)]] for non-keyword arguments
+* Since [[Release 0.5.0 (Watermelon)]] for keyword arguments
 
 ***
 
@@ -193,23 +293,41 @@ ttest paired dataframe z x y
 
 **Commands:** 
 * ```ttest wilcoxon {list|series|tuple|vector} <variable name A> <variable name B>```
+* ```ttest wilcoxon {list|series|tuple|vector} data=<variable name A>;<variable name B>```
 * ```ttest wilcoxon {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
+* ```ttest wilcoxon {dataframe|df|frame|table} wide data=<variable name>.<series name A>;<variable name>.<series name B>```
 
 **Examples:**
-* Wilcoxon Signed-Rank test from list of values
+* Wilcoxon Signed-Rank test from list of values using non-keyword arguments
 ```
 let x be list 2,3,4,5,6,7,8,9
 let y be list 3,4,5,6,7,8,9,10
 ttest wilcoxon list x y
 ```
 
-* Wilcoxon Signed-Rank test from values in dataframe (wide)
+* Wilcoxon Signed-Rank test from list of values using keyword arguments
+```
+let x be list 2,3,4,5,6,7,8,9
+let y be list 3,4,5,6,7,8,9,10
+ttest wilcoxon list data=x;y
+```
+
+* Wilcoxon Signed-Rank test from values in dataframe (wide) using non-keyword arguments
 ```
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
 let z be dataframe x:x y:y
 ttest wilcoxon dataframe wide z x y
 ```
+* Wilcoxon Signed-Rank test from values in dataframe (wide) using keyword arguments
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let z be dataframe x:x y:y
+ttest wilcoxon dataframe wide data=z.x;z.y
+```
 
 **Implementation:** 
-* Since [[Release 0.4.0 (Bubble Tea)]]
+* Since [[Release 0.4.0 (Bubble Tea)]] for non-keyword arguments
+* Since [[Release 0.5.0 (Watermelon)]] for keyword arguments
+
