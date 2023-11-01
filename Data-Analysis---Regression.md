@@ -11,20 +11,35 @@ The following means are implemented:
 
 **Commands:** 
 * ```regress linear <dependent variable name> <independent variable name>``` for $Y = \sum \beta_iX_i + c$
+* ```regress linear y=<dependent variable name> x=<independent variable name> intercept=<intercept flag>``` for $Y = \sum \beta_iX_i + c$
 * ```regress linear <dependent variable name> <independent variable name> False``` for $Y = \sum \beta_iX_i$
+* ```regress linear y=<dependent variable name> x=<independent variable name>``` for $Y = \sum \beta_iX_i$ 
 
 **Example:** 
-* Simple linear regression 
+* Simple linear regression using non-keyword arguments
 ```
 let x be list 2,3,4,5,6,7,8,9
 let y be list 2,3,3,5,6,5,8,9
 regress linear y x
 ```
-* Multiple linear regression 
+* Simple linear regression using keyword arguments
+```
+let x be list 2,3,4,5,6,7,8,9
+let y be list 2,3,3,5,6,5,8,9
+regress linear y=y x=x intercept=yes
+```
+* Multiple linear regression using non-keyword arguments
 ```
 read excel edata from data/random_5_samples.xlsx Sheet1
 let y be list 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
 regress linear y edata
+```
+```
+* Multiple linear regression using keyword arguments
+```
+read excel edata from data/random_5_samples.xlsx Sheet1
+let y be list 1,2,3,4,5,6,7,8,9,10,11,12,13,14,15
+regress linear y=y x=edata intercept=yes
 ```
 
 **Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
