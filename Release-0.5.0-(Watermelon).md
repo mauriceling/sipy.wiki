@@ -7,6 +7,11 @@ Release 0.4.0 (Bubble Tea), dated 10 June 2023.
 * [Release Page]()
 
 ### Data Analysis
+**Keyword arguments for regression (regress):**
+* ```regress linear y=<dependent variable name> x=<independent variable name>```
+* ```regress linear y=<dependent variable name> x=<independent variable name> intercept=<intercept flag>```
+* ```regress logistic y=<dependent variable name> x=<independent variable name>```
+
 **Keyword arguments for t-tests (ttest):**
 * ```ttest 1s {list|series|tuple|vector} data=<variable name> mu=<population mean>```
 * ```ttest 1s {dataframe|df|frame|table} wide data=<variable name>.<series name> mu=<population mean>```
