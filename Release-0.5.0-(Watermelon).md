@@ -1,4 +1,4 @@
-Release 0.4.0 (Bubble Tea), dated 10 June 2023.
+Release 0.5.0 (Watermelon), dated -----.
 
 * [Source code (zip)]()
 * [Windows GUI application]() (Single executable file)
