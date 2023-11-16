@@ -9,6 +9,7 @@ The following sets of commands are implemented:
 **Purpose:** Show the status of SiPy.
 
 **Commands:**
+1. ```show {available_plugins|aplug|a}``` to show available plugins. Implemented since [[Release 0.5.0 (Watermelon)]].
 1. ```show {environment|env|e}``` to show environmental variables. Implemented since [[Release 0.1.0 (Giant Turtle)]].
 1. ```show {data|d}``` to show all the variables. Implemented since [[Release 0.1.0 (Giant Turtle)]].
 1. ```show {data|d} [variable name]``` to show a specific variable. Implemented since [[Release 0.1.0 (Giant Turtle)]].
