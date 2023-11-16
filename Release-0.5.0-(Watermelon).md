@@ -6,6 +6,9 @@ Release 0.5.0 (Watermelon), dated -----.
 * [Windows application]() (Zipped folder containing GUI and command line executable files)
 * [Release Page]()
 
+### Data Management
+1. ```let <new_variable_name> melt <existing_variable_name> factor_name=<name of new factor> value_name=<name of value>```
+
 ### Data Analysis
 **Keyword arguments for regression (regress):**
 * ```regress linear y=<dependent variable name> x=<independent variable name>```
