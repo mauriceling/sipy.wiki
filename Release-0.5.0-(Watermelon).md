@@ -1,4 +1,4 @@
-Release 0.5.0 (Watermelon), dated -----.
+Release 0.5.0 (Watermelon), dated 17th November 2023.
 
 * [Source code (zip)]()
 * [Windows GUI application]() (Single executable file)
