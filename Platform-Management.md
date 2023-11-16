@@ -1,8 +1,8 @@
 Overarching purpose: Operations / commands to view / change the behaviour of SiPy.
 
 The following sets of commands are implemented:
-1. [set](https://github.com/mauriceling/sipy/wiki/Platform-Management/_edit#show)
-1. [show](https://github.com/mauriceling/sipy/wiki/Platform-Management/_edit#show)
+1. [set](https://github.com/mauriceling/sipy/wiki/Platform-Management#set)
+1. [show](https://github.com/mauriceling/sipy/wiki/Platform-Management#show)
 
 ***
 ### Set
