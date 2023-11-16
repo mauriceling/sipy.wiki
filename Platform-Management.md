@@ -1,8 +1,17 @@
 Overarching purpose: Operations / commands to view / change the behaviour of SiPy.
 
 The following sets of commands are implemented:
+1. [set](https://github.com/mauriceling/sipy/wiki/Platform-Management/_edit#show)
 1. [show](https://github.com/mauriceling/sipy/wiki/Platform-Management/_edit#show)
 
+***
+### Set
+**Purpose:**
+
+**Commands:**
+1. ```set {current_directory|cwd} <new current directory>``` to change current working directory. Implemented since [[Release 0.5.0 (Watermelon)]].
+1. ```set prompt <new prompt>``` to change prompt. Implemented since [[Release 0.5.0 (Watermelon)]].
+1. ```set {separator|sep} <new separator>``` to change separator / delimiter. Implemented since [[Release 0.5.0 (Watermelon)]].
 ***
 
 ### Show
