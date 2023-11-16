@@ -5,6 +5,7 @@ The following commands are implemented:
 1. [let: be: list](https://github.com/mauriceling/sipy/wiki/Data-Management#let-be-list)
 1. [let: be: number](https://github.com/mauriceling/sipy/wiki/Data-Management#let-be-number)
 1. [let: from: frame](https://github.com/mauriceling/sipy/wiki/Data-Management#let-from-frame)
+1. [let: melt](https://github.com/mauriceling/sipy/wiki/Data-Management#let-melt)
 1. [read: excel](https://github.com/mauriceling/sipy/wiki/Data-Management#read-excel)
 
 ***
@@ -66,6 +67,21 @@ let k from dataframe z x
 
 **Implementation:** Since [[Release 0.3.0 (Durian)]]
 
+***
+### let: melt
+**Purpose:** Convert a data frame from wide format to long format.
+
+**Commands:** ```let <new_variable_name> melt <existing_variable_name> factor_name=<name of new factor> value_name=<name of value>```
+
+**Example:**
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let z be dataframe X:x Y:y
+let m melt z factor_name=factor value_name=value
+```
+
+**Implementation:** Since [[Release 0.5.0 (Watermelon)]]
 ***
 
 ### read: excel
