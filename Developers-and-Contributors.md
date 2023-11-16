@@ -4,3 +4,6 @@
 **Core Developers (in alphabetical order):**
 1. [Mathialagan Mugundhan](https://github.com/Mugu17777777)
 1. [Nicholas TF Tan](https://github.com/NicholasTTF)
+
+**Contributors (in alphabetical order):**
+1. [Tan Zhi Hui Jensen](https://github.com/Jensen19142)
