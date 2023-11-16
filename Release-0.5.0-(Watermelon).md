@@ -39,4 +39,7 @@ Release 0.5.0 (Watermelon), dated -----.
 * ```variance levene {list|series|tuple|vector} data=<variable name 1>;<variable name 2>; ... ;<variable name N>```
 * ```variance levene {dataframe|df|frame|table} wide data=<variable name>```
 
+### Platform Management
+1. ```show {available_plugins|aplug|a}```
+
 **Tidbits:** The code name "Watermelon" was given by [Marcus Chua](https://MarcusChuaTongEn.github.io).
