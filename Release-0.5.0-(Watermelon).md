@@ -40,6 +40,9 @@ Release 0.5.0 (Watermelon), dated -----.
 * ```variance levene {dataframe|df|frame|table} wide data=<variable name>```
 
 ### Platform Management
+1. ```set {current_directory|cwd} <new current directory>```
+1. ```set prompt <new prompt>``` to change prompt.
+1. ```set {separator|sep} <new separator>``` to change separator / delimiter.
 1. ```show {available_plugins|aplug|a}```
 
 **Tidbits:** The code name "Watermelon" was given by [Marcus Chua](https://MarcusChuaTongEn.github.io).
