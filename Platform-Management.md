@@ -3,7 +3,7 @@ Overarching purpose: Operations / commands to view / change the behaviour of SiP
 The following sets of commands are implemented:
 1. [set](https://github.com/mauriceling/sipy/wiki/Platform-Management#set)
 1. [show](https://github.com/mauriceling/sipy/wiki/Platform-Management#show)
-1. [show](https://github.com/mauriceling/sipy/wiki/Platform-Management#systest)
+1. [systest](https://github.com/mauriceling/sipy/wiki/Platform-Management#systest)
 
 ***
 
