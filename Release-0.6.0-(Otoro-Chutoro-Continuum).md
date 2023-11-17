@@ -1,0 +1,10 @@
+Release 0.6.0 (Otoro-Chutoro Continuum), dated xxxxx.
+
+* [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.6.0.zip)
+* [Windows GUI application](https://github.com/mauriceling/sipy/releases/download/v0.6.0/sipy.exe) (Single executable file)
+* [Windows command line application](https://github.com/mauriceling/sipy/releases/download/v0.6.0/sipy_CLI.exe) (Single executable file)
+* [Windows application](https://github.com/mauriceling/sipy/releases/download/v0.6.0/sipy.zip) (Zipped folder containing GUI and command line executable files)
+* [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.6.0)
+
+### Data Management
+1. ```systest plugin_system```
