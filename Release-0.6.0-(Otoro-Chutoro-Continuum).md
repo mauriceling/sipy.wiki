@@ -8,3 +8,5 @@ Release 0.6.0 (Otoro-Chutoro Continuum), dated xxxxx.
 
 ### Data Management
 1. ```systest plugin_system```
+
+**Tidbits:** Lyn, one of my primary school friends, loves Otoro and Chutoro. 
