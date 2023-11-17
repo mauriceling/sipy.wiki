@@ -5,13 +5,15 @@ The following sets of commands are implemented:
 1. [show](https://github.com/mauriceling/sipy/wiki/Platform-Management#show)
 
 ***
+
 ### Set
-**Purpose:**
+**Purpose:** Set / change various status of SiPy.
 
 **Commands:**
 1. ```set {current_directory|cwd} <new current directory>``` to change current working directory. Implemented since [[Release 0.5.0 (Watermelon)]].
 1. ```set prompt <new prompt>``` to change prompt. Implemented since [[Release 0.5.0 (Watermelon)]].
 1. ```set {separator|sep} <new separator>``` to change separator / delimiter. Implemented since [[Release 0.5.0 (Watermelon)]].
+
 ***
 
 ### Show
@@ -26,3 +28,11 @@ The following sets of commands are implemented:
 1. ```show {item|i} <history number>``` to show a specific command in history and its corresponding results. Implemented since [[Release 0.1.0 (Giant Turtle)]].
 1. ```show {modules|mod|m}``` to show the list of available modules. Implemented since [[Release 0.1.0 (Giant Turtle)]].
 1. ```show {result|r}``` to show all the results from command execution. Implemented since [[Release 0.1.0 (Giant Turtle)]].
+
+***
+
+### Systest
+**Purpose:** Test SiPy system
+
+**Commands:**
+1. ```systest plugin_system``` to test plugin system. Implemented since [[Release 0.6.0 (Otoro-Chutoro Continuum)]].
