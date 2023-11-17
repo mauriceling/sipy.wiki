@@ -1,10 +1,10 @@
 Release 0.5.0 (Watermelon), dated 17th November 2023.
 
-* [Source code (zip)]()
-* [Windows GUI application]() (Single executable file)
-* [Windows command line application]() (Single executable file)
-* [Windows application]() (Zipped folder containing GUI and command line executable files)
-* [Release Page]()
+* [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.5.0.zip)
+* [Windows GUI application](https://github.com/mauriceling/sipy/releases/download/v0.5.0/sipy.exe) (Single executable file)
+* [Windows command line application](https://github.com/mauriceling/sipy/releases/download/v0.5.0/sipy_CLI.exe) (Single executable file)
+* [Windows application](https://github.com/mauriceling/sipy/releases/download/v0.5.0/sipy.zip) (Zipped folder containing GUI and command line executable files)
+* [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.5.0)
 
 ### Data Management
 1. ```let <new_variable_name> melt <existing_variable_name> factor_name=<name of new factor> value_name=<name of value>```
