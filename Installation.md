@@ -36,3 +36,11 @@ If you don't see any errors, **CONGRATULATIONS and lets have a drink**.
 
 # <a name="No-Installation-Method">No Installation Method</a>
 
+1. Go to SiPy release page - https://github.com/mauriceling/sipy/releases
+1. Find the latest release (assuming that the latest release is v0.5.0), click on the corresponding "Assets".
+1. Download 
+    1. `sipy.exe` if you just want the Windows GUI application,
+    1. `sipy_CLI.exe` if you just want the Windows command line application, or
+    1. `sipy.zip` if you want both Windows GUI and command line applications.
+1. Unzip `sipy.zip` into a new folder if you have downloaded it.
+1. Double-click on `sipy_CLI.exe` or `sipy.exe` to launch SiPy command line version or SiPy GUI version, respectively.
