@@ -1,4 +1,4 @@
-# Statistics in Python (SiPy): Python-Based Statistical Graphical User Interface for R/Python
+# Statistics in Python (SiPy): Python-Based Statistical Graphical User Interface for Python
 
 1. [[Genesis and History]]
 1. [[Installation]]
