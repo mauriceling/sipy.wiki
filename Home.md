@@ -15,6 +15,7 @@
       1. [ttest](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest) (Tests to compare means of 2 sets of observations)
       1. [variance](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Variance-Test) (Tests for equality of variances)
    1. [[Platform Management]]: Commands to show and manage the behaviour of SiPy
+1. [[SiPy Scripting]]
 1. Development Guides
    1. [[How to Develop a Plugin]]
 1. [[Wide Dataframe vs Long Dataframe]]
