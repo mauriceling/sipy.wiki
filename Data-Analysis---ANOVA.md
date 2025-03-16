@@ -51,6 +51,7 @@ anova 1way dataframe wide data=z
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
 * Since [[Release 0.3.0 (Durian)]] for {dataframe|df|frame|table}
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]] for keyword arguments
 
 ***
 
@@ -106,16 +107,24 @@ anova 1way dataframe wide data=z
 * ```anova rm {dataframe|df|frame|table} wide <variable name>```
 
 **Examples:**
-* 1-way repeated measures ANOVA from dataframe (wide)
+* 1-way repeated measures ANOVA from dataframe (wide) using non-keyword arguments
 ```
 let X1 be list 1,2,3,4,5,6
 let X2 be list 2,3,4,5,6,7
 let z be dataframe X1:X1 X2:X2
 anova rm dataframe wide z
 ```
+* 1-way repeated measures ANOVA from dataframe (wide) using keyword arguments
+```
+let X1 be list 1,2,3,4,5,6
+let X2 be list 2,3,4,5,6,7
+let z be dataframe X1:X1 X2:X2
+anova rm dataframe wide data=z
+```
 
 **Implementation:** 
 * Since [[Release 0.4.0 (Bubble Tea)]] for 1-way repeated measures ANOVA on {dataframe|df|frame|table} wide 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]] for keyword arguments
 
 ***
 
