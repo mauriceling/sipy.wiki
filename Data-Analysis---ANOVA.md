@@ -18,21 +18,35 @@ The following means are implemented:
 * ```anova 1way {dataframe|df|frame|table} <variable name>```
 
 **Examples:**
-* ANOVA from list of values
+* ANOVA from list of values using non-keyword arguments
 ```
 let X1 be list 1,2,3,4,5,6
 let X2 be list 2,3,4,5,6,7
 let X3 be list 3,4,5,6,7,8
 anova 1way list X1 X2 X3
 ```
+* ANOVA from list of values using keyword arguments
+```
+let X1 be list 1,2,3,4,5,6
+let X2 be list 2,3,4,5,6,7
+let X3 be list 3,4,5,6,7,8
+anova 1way list data=X1,X2,X3
+```
 
 **Examples:**
-* ANOVA from dataframe (wide format)
+* ANOVA from dataframe (wide format) using non-keyword arguments
 ```
 let X1 be list 1,2,3,4,5,6
 let X2 be list 2,3,4,5,6,7
 let z be dataframe X1:X1 X2:X2
 anova 1way dataframe wide z
+```
+* ANOVA from dataframe (wide format) using keyword arguments
+```
+let X1 be list 1,2,3,4,5,6
+let X2 be list 2,3,4,5,6,7
+let z be dataframe X1:X1 X2:X2
+anova 1way dataframe wide data=z
 ```
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]] for {list|series|tuple|vector}
