@@ -61,9 +61,9 @@ ttest 1s dataframe wide data=z.x mu=5
 
 **Commands:** 
 * ```ttest 2se {list|series|tuple|vector} <variable name A> <variable name B>```
-* ```ttest 2se {list|series|tuple|vector} data=<variable name A>;<variable name B>```
+* ```ttest 2se {list|series|tuple|vector} data=<variable name A>,<variable name B>```
 * ```ttest 2se {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
-* ```ttest 2se {dataframe|df|frame|table} wide data=<variable name>.<series name A>;<variable name>.<series name B>```
+* ```ttest 2se {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
 
 **Examples:**
 * t-test from list of values using non-keyword arguments
@@ -77,7 +77,7 @@ ttest 2se list x y
 ```
 let x be list 2,3,4,5,6,7,8,9
 let y be list 3,4,5,6,7,8,9,10
-ttest 2se list data=x;y
+ttest 2se list data=x,y
 ```
 
 * t-test from values in dataframe (wide) using non-keyword arguments
@@ -93,7 +93,7 @@ ttest 2se dataframe wide z x y
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
 let z be dataframe x:x y:y
-ttest 2se dataframe wide data=z.x;z.y
+ttest 2se dataframe wide data=z.x,z.y
 ```
 
 **Implementation:** 
@@ -108,9 +108,9 @@ ttest 2se dataframe wide data=z.x;z.y
 
 **Commands:** 
 * ```ttest 2su {list|series|tuple|vector} <variable name A> <variable name B>```
-* ```ttest 2su {list|series|tuple|vector} data=<variable name A>;<variable name B>```
+* ```ttest 2su {list|series|tuple|vector} data=<variable name A>,<variable name B>```
 * ```ttest 2su {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
-* ```ttest 2su {dataframe|df|frame|table} wide data=<variable name>.<series name A>;<variable name>.<series name B>```
+* ```ttest 2su {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
 
 **Examples:**
 * t-test from list of values using non-keyword arguments
@@ -124,7 +124,7 @@ ttest 2su list x y
 ```
 let x be list 2,3,4,5,6,7,8,9
 let y be list 3,4,5,6,7,8,9,10
-ttest 2su list data=x;y
+ttest 2su list data=x,y
 ```
 
 * t-test from values in dataframe (wide) using non-keyword arguments
@@ -140,7 +140,7 @@ ttest 2su dataframe wide z x y
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
 let z be dataframe x:x y:y
-ttest 2su dataframe wide data=z.x;z.y
+ttest 2su dataframe wide data=z.x,z.y
 ```
 
 **Implementation:** 
@@ -155,9 +155,9 @@ ttest 2su dataframe wide data=z.x;z.y
 
 **Commands:** 
 * ```ttest mwu {list|series|tuple|vector} <variable name A> <variable name B>```
-* ```ttest mwu {list|series|tuple|vector} data=<variable name A>;<variable name B>```
+* ```ttest mwu {list|series|tuple|vector} data=<variable name A>,<variable name B>```
 * ```ttest mwu {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
-* ```ttest mwu {dataframe|df|frame|table} wide data=<variable name>.<series name A>;<variable name>.<series name B>```
+* ```ttest mwu {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
 
 **Examples:**
 * Mann-Whitney U-test from list of values using non-keyword arguments
@@ -171,7 +171,7 @@ ttest mwu list x y
 ```
 let x be list 2,3,4,5,6,7,8,9
 let y be list 3,4,5,6,7,8,9,10
-ttest mwu list data=x;y
+ttest mwu list data=x,y
 ```
 
 * Mann-Whitney U-test from values in dataframe (wide) using non-keyword arguments
@@ -187,7 +187,7 @@ ttest mwu dataframe wide z x y
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
 let z be dataframe x:x y:y
-ttest mwu dataframe wide data=z.x;z.y
+ttest mwu dataframe wide data=z.x,z.y
 ```
 
 **Implementation:** 
@@ -201,9 +201,9 @@ ttest mwu dataframe wide data=z.x;z.y
 
 **Commands:** 
 * ```ttest paired {list|series|tuple|vector} <variable name A> <variable name B>```
-* ```ttest paired {list|series|tuple|vector} data=<variable name A>;<variable name B>```
+* ```ttest paired {list|series|tuple|vector} data=<variable name A>,<variable name B>```
 * ```ttest paired {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
-* ```ttest paired {dataframe|df|frame|table} wide data=<variable name>.<series name A>;<variable name>.<series name B>```
+* ```ttest paired {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
 
 **Examples:**
 * t-test from list of values using non-keyword arguments
@@ -217,7 +217,7 @@ ttest paired list x y
 ```
 let x be list 2,3,4,5,6,7,8,9
 let y be list 3,4,5,6,7,8,9,10
-ttest paired list data=x;y
+ttest paired list data=x,y
 ```
 
 * t-test from values in dataframe (wide) using non-keyword arguments
@@ -233,7 +233,7 @@ ttest paired dataframe z x y
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
 let z be dataframe x:x y:y
-ttest paired dataframe data=z.x;z.y
+ttest paired dataframe data=z.x,z.y
 ```
 
 **Implementation:** 
@@ -248,9 +248,9 @@ ttest paired dataframe data=z.x;z.y
 
 **Commands:** 
 * ```ttest tost {list|series|tuple|vector} <variable name A> <variable name B>```
-* ```ttest tost {list|series|tuple|vector} data=<variable name A>;<variable name B>```
+* ```ttest tost {list|series|tuple|vector} data=<variable name A>,<variable name B>```
 * ```ttest tost {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
-* ```ttest tost {dataframe|df|frame|table} wide data=<variable name>.<series name A>;<variable name>.<series name B>```
+* ```ttest tost {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
 
 **Examples:**
 * TOST from list of values using non-keyword arguments
@@ -264,7 +264,7 @@ ttest tost list x y
 ```
 let x be list 2,3,4,5,6,7,8,9
 let y be list 3,4,5,6,7,8,9,10
-ttest tost list data=x;y
+ttest tost list data=x,y
 ```
 
 * TOST from values in dataframe (wide) using non-keyword arguments
@@ -279,7 +279,7 @@ ttest tose dataframe wide z x y
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
 let z be dataframe x:x y:y
-ttest tost dataframe wide data=z.x;z.y
+ttest tost dataframe wide data=z.x,z.y
 ```
 
 **Implementation:** 
@@ -293,9 +293,9 @@ ttest tost dataframe wide data=z.x;z.y
 
 **Commands:** 
 * ```ttest wilcoxon {list|series|tuple|vector} <variable name A> <variable name B>```
-* ```ttest wilcoxon {list|series|tuple|vector} data=<variable name A>;<variable name B>```
+* ```ttest wilcoxon {list|series|tuple|vector} data=<variable name A>,<variable name B>```
 * ```ttest wilcoxon {dataframe|df|frame|table} wide <variable name> <series name A> <series name B>```
-* ```ttest wilcoxon {dataframe|df|frame|table} wide data=<variable name>.<series name A>;<variable name>.<series name B>```
+* ```ttest wilcoxon {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
 
 **Examples:**
 * Wilcoxon Signed-Rank test from list of values using non-keyword arguments
@@ -309,7 +309,7 @@ ttest wilcoxon list x y
 ```
 let x be list 2,3,4,5,6,7,8,9
 let y be list 3,4,5,6,7,8,9,10
-ttest wilcoxon list data=x;y
+ttest wilcoxon list data=x,y
 ```
 
 * Wilcoxon Signed-Rank test from values in dataframe (wide) using non-keyword arguments
@@ -324,7 +324,7 @@ ttest wilcoxon dataframe wide z x y
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
 let z be dataframe x:x y:y
-ttest wilcoxon dataframe wide data=z.x;z.y
+ttest wilcoxon dataframe wide data=z.x,z.y
 ```
 
 **Implementation:** 
