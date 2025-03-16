@@ -7,6 +7,9 @@ Release 0.6.0 (Otoro-Chutoro Continuum), dated xxxxx.
 * [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.6.0)
 
 ### Data Management
+1. ```let <variable_name> be clist <comma-separated values>```
+1. ```let <variable_name> be dlist <comma-separated values>```
+1. ```let <variable_name> be slist <comma-separated values>```
 1. ```systest plugin_system```
 
 ### Data Analysis
