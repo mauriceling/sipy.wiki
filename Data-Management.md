@@ -3,6 +3,8 @@
 The following commands are implemented:
 1. [let: be: frame](https://github.com/mauriceling/sipy/wiki/Data-Management#let-be-frame)
 1. [let: be: list](https://github.com/mauriceling/sipy/wiki/Data-Management#let-be-list)
+1. [let: be: dlist](https://github.com/mauriceling/sipy/wiki/Data-Management#let-be-dlist)
+1. [let: be: slist](https://github.com/mauriceling/sipy/wiki/Data-Management#let-be-slist)
 1. [let: be: number](https://github.com/mauriceling/sipy/wiki/Data-Management#let-be-number)
 1. [let: from: frame](https://github.com/mauriceling/sipy/wiki/Data-Management#let-from-frame)
 1. [let: melt](https://github.com/mauriceling/sipy/wiki/Data-Management#let-melt)
@@ -26,15 +28,41 @@ let z be dataframe x:x y:y
 ***
 
 ### let: be: list
-**Purpose:** Assigning variable name to a list / array.
+**Purpose:** Assigning variable name to a continuous (float) list / array.
 
-**Commands:** ```let <variable_name> be {list|series|tuple|vector} <comma-separated values>```
+**Commands:** ```let <variable_name> be {list|clist|series|tuple|vector} <comma-separated values>```
 
 **Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
 
 **Example:** `x = [1, 2, 3, 4, 5]`
 ```
 let x be list 1,2,3,4,5
+```
+***
+
+### let: be: dlist
+**Purpose:** Assigning variable name to a discrete (integer) list / array.
+
+**Commands:** ```let <variable_name> be dlist <comma-separated values>```
+
+**Implementation:** Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+**Example:** `x = [1, 2, 3, 4, 5]`
+```
+let x be dlist 1,2,3,4,5
+```
+***
+
+### let: be: slist
+**Purpose:** Assigning variable name to a string (character) list / array.
+
+**Commands:** ```let <variable_name> be slist <comma-separated values>```
+
+**Implementation:** Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+**Example:** `x = ["A", "B", "C", "D", "E"]`
+```
+let x be dlist A,B,C,D,E
 ```
 ***
 
