@@ -272,7 +272,7 @@ ttest tost list data=x,y
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
 let z be dataframe x:x y:y
-ttest tose dataframe wide z x y
+ttest tost dataframe wide z x y
 ```
 * TOST from values in dataframe (wide) using keyword arguments
 ```
