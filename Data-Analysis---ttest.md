@@ -225,7 +225,7 @@ ttest paired list data=x,y
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
 let z be dataframe x:x y:y
-ttest paired dataframe z x y
+ttest paired dataframe wide z x y
 ```
 
 * t-test from values in dataframe (wide) using keyword arguments
@@ -233,7 +233,7 @@ ttest paired dataframe z x y
 let x be list 1,2,3,4,5
 let y be list 2,3,4,5,6
 let z be dataframe x:x y:y
-ttest paired dataframe data=z.x,z.y
+ttest paired dataframe wide data=z.x,z.y
 ```
 
 **Implementation:** 
