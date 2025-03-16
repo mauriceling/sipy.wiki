@@ -13,5 +13,6 @@ Release 0.6.0 (Otoro-Chutoro Continuum), dated xxxxx.
 **Keyword arguments for ANOVA (anova):**
 * ```anova 1way {list|series|tuple|vector} data=<variable name 1>,<variable name 2>, ... ,<variable name N>```
 * ```anova 1way {dataframe|df|frame|table} wide data=<variable name>```
+* ```anova rm {dataframe|df|frame|table} wide data=<variable name>```
 
 **Tidbits:** Lyn, one of my primary school friends, loves Otoro and Chutoro. 
