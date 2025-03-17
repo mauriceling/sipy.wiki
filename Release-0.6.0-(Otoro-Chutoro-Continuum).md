@@ -43,8 +43,10 @@ Release 0.6.0 (Otoro-Chutoro Continuum), dated xxxxx.
 **Keyword arguments for mean (mean):**
 
 **Keyword arguments for normality tests (normality):**
-
-**Keyword arguments for variance tests (variance):**
+* ```normality kurtosis data=<variable_name>```
+* ```normality {jarquebera|jb} data=<variable_name>```
+* ```normality {shapirowilk|sw} data=<variable_name>```
+* ```normality {skewtest|sk} data=<variable_name>```
 
 **R-based regression:**
 * ```rregress {decision_tree|dt} data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
