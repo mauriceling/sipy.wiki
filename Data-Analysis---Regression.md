@@ -3,6 +3,19 @@
 The following means are implemented:
 1. [Simple / Multiple Linear Regression](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Regression#simple--multiple-linear-regression)
 1. [Logistic Regression](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Regression#logistic-regression)
+1. [Decision Tree Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#decision-tree-regression-using-r)
+1. [Elastic Net Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#elastic-net-regression-using-r)
+1. [Gradient Boosting Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#gradient-boosting-regression-using-r)
+1. [Hurdle Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#hurdle-regression-using-r)
+1. [Lasso Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#lasso-regression-using-r)
+1. [Linear Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#linear-regression-using-r)
+1. [Negative Binomial Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#negative-binomial-regression-using-r)
+1. [Poisson Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#poisson-regression-using-r)
+1. [Probit Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#probit-regression-using-r)
+1. [Random Forest Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#random-forest-regression-using-r)
+1. [Support Vector Machine Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#support-vector-machine-regression-using-r)
+1. [Support Vector Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#support-vector-regression-using-r)
+1. [Zero Inflated Count Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#zero-inflated-count-regression-using-r)
 
 ***
 
@@ -83,3 +96,314 @@ regress logistic y=y x=edata
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]]
 * Since [[Release 0.5.0 (Watermelon)]] for keyword arguments
+
+***
+
+### Decision Tree Regression (Using R)
+**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous.
+
+**Command:** 
+* ```rregress {decision_tree|dt} data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress decision_tree data=df y=yN x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
+### Elastic Net Regression (Using R)
+**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous.
+
+**Command:** 
+* ```rregress {elasticnet|elastic|enet} data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress elasticnet data=df y=yN x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
+### Gradient Boosting Regression (Using R)
+**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous.
+
+**Command:** 
+* ```rregress {gradient_boosting|gb} data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress gradient_boosting data=df y=yN x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
+### Hurdle Regression (Using R)
+**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is binary.
+
+**Command:** 
+* ```rregress hurdle data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress hurdle data=df y=yB x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+### Lasso Regression (Using R)
+**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous.
+
+**Command:** 
+* ```rregress lasso data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress lasso data=df y=yN x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
+### Linear Regression (Using R)
+**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous.
+
+**Command:** 
+* ```rregress lm data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress lm data=df y=yN x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
+### Negative Binomial Regression (Using R)
+**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is binary.
+
+**Command:** 
+* ```rregress negbinom data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress negbinom data=df y=yB x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
+### Poisson Regression (Using R)
+**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is binary.
+
+**Command:** 
+* ```rregress poisson data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress poisson data=df y=yB x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
+### Probit Regression (Using R)
+**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is binary.
+
+**Command:** 
+* ```rregress probit data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress probit data=df y=yB x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
+### Random Forest Regression (Using R)
+**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous.
+
+**Command:** 
+* ```rregress randomforest data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress randomforest data=df y=yN x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
+### Support Vector Machine Regression (Using R)
+**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous.
+
+**Command:** 
+* ```rregress svm data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress svm data=df y=yN x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
+### Support Vector Regression (Using R)
+**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous.
+
+**Command:** 
+* ```rregress svr data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress svr data=df y=yN x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
+### Zero Inflated Count Regression (Using R)
+**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is binary.
+
+**Command:** 
+* ```rregress zeroinfl data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress zeroinfl data=df y=yB x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
