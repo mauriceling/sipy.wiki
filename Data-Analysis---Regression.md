@@ -20,7 +20,7 @@ The following means are implemented:
 ***
 
 ### Simple / Multiple Linear Regression
-**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y.
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y.
 
 **Commands:** 
 * ```regress linear <dependent variable name> <independent variable name>``` for $Y = \sum \beta_iX_i + c$
@@ -61,7 +61,7 @@ regress linear y=y x=edata intercept=yes
 ***
 
 ### Logistic Regression
-**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is binary.
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is binary.
 
 **Command:** 
 * ```regress logistic <dependent variable name> <independent variable name>```
@@ -100,7 +100,7 @@ regress logistic y=y x=edata
 ***
 
 ### Decision Tree Regression (Using R)
-**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous; using rpart package.
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is continuous; using rpart package.
 
 **Command:** 
 * ```rregress {decision_tree|dt} data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
@@ -124,7 +124,7 @@ rregress decision_tree data=df y=yN x=x1,x2,x3,x4,x5
 ***
 
 ### Elastic Net Regression (Using R)
-**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous; using glmnet package.
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is continuous; using glmnet package.
 
 **Command:** 
 * ```rregress {elasticnet|elastic|enet} data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
@@ -148,7 +148,7 @@ rregress elasticnet data=df y=yN x=x1,x2,x3,x4,x5
 ***
 
 ### Gradient Boosting Regression (Using R)
-**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous; using gbm package.
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is continuous; using gbm package.
 
 **Command:** 
 * ```rregress {gradient_boosting|gb} data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
@@ -172,7 +172,7 @@ rregress gradient_boosting data=df y=yN x=x1,x2,x3,x4,x5
 ***
 
 ### Hurdle Regression (Using R)
-**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is binary; using pscl package.
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is binary; using pscl package.
 
 **Command:** 
 * ```rregress hurdle data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
@@ -194,7 +194,7 @@ rregress hurdle data=df y=yB x=x1,x2,x3,x4,x5
 * Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
 
 ### Lasso Regression (Using R)
-**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous; using glmnet.
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is continuous; using glmnet.
 
 **Command:** 
 * ```rregress lasso data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
@@ -218,7 +218,7 @@ rregress lasso data=df y=yN x=x1,x2,x3,x4,x5
 ***
 
 ### Linear Regression (Using R)
-**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous; using lm package.
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is continuous; using lm package.
 
 **Command:** 
 * ```rregress lm data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
@@ -242,7 +242,7 @@ rregress lm data=df y=yN x=x1,x2,x3,x4,x5
 ***
 
 ### Negative Binomial Regression (Using R)
-**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is binary; using MASS package.
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is binary; using MASS package.
 
 **Command:** 
 * ```rregress negbinom data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
@@ -266,7 +266,7 @@ rregress negbinom data=df y=yB x=x1,x2,x3,x4,x5
 ***
 
 ### Poisson Regression (Using R)
-**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is binary; using glm package.
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is binary; using glm package.
 
 **Command:** 
 * ```rregress poisson data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
@@ -290,7 +290,7 @@ rregress poisson data=df y=yB x=x1,x2,x3,x4,x5
 ***
 
 ### Probit Regression (Using R)
-**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is binary; using glm package.
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is binary; using glm package.
 
 **Command:** 
 * ```rregress probit data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
@@ -314,7 +314,7 @@ rregress probit data=df y=yB x=x1,x2,x3,x4,x5
 ***
 
 ### Random Forest Regression (Using R)
-**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous; using randomForest package.
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is continuous; using randomForest package.
 
 **Command:** 
 * ```rregress randomforest data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
@@ -338,7 +338,7 @@ rregress randomforest data=df y=yN x=x1,x2,x3,x4,x5
 ***
 
 ### Support Vector Machine Regression (Using R)
-**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous; using e1071 package.
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is continuous; using e1071 package.
 
 **Command:** 
 * ```rregress svm data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
@@ -362,7 +362,7 @@ rregress svm data=df y=yN x=x1,x2,x3,x4,x5
 ***
 
 ### Support Vector Regression (Using R)
-**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is continuous; using e1071 package.
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is continuous; using e1071 package.
 
 **Command:** 
 * ```rregress svr data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
@@ -386,7 +386,7 @@ rregress svr data=df y=yN x=x1,x2,x3,x4,x5
 ***
 
 ### Zero Inflated Count Regression (Using R)
-**Purpose:** Generate the between independent variables $X_i$ and dependent variable Y, where Y is binary; using pscl package.
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is binary; using pscl package.
 
 **Command:** 
 * ```rregress zeroinfl data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
