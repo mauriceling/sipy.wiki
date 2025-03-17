@@ -263,6 +263,7 @@ compute_effsize none list x y
 let x be list 2,3,4,5,6,7,8,9
 let y be list 3,4,5,6,7,8,9,10
 compute_effsize none list data=x,y
+```
 
 * From values in dataframe (wide) using non-keyword arguments
 ```
