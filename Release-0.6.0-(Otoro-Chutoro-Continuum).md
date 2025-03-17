@@ -46,7 +46,7 @@ Release 0.6.0 (Otoro-Chutoro Continuum), dated xxxxx.
 * ```correlate percbend {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
 * ```correlate skipped {list|series|tuple|vector} data=<variable name A>,<variable name B>```
 * ```correlate skipped {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
-* ```correlate spearman {list|series|tuple|vector} data=<variable name A>,<variable name B>````
+* ```correlate spearman {list|series|tuple|vector} data=<variable name A>,<variable name B>```
 * ```correlate spearman {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
 
 **Keyword arguments for descriptive statistics (describe):**
