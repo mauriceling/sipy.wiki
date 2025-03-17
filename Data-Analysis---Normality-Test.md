@@ -12,13 +12,16 @@ The following are implemented:
 
 **Purpose:** Evaluate whether the data sample originates from a normally distributed population using kurtosis.
 
-**Commands:** ```normality kurtosis <variable name>```
+**Commands:** 
+* ```normality kurtosis <variable name>```
+* ```normality kurtosis data=<variable name>```
 
 **Example:**
 * Kurtosis test from list
 ```
 let x be list 2,3,4,5,6,7,8,9
 normality kurtosis x
+normality kurtosis data=x
 ```
 * Kurtosis test from dataframe
 ```
@@ -27,11 +30,13 @@ let X2 be list 2,3,4,5,6,7
 let X3 be list 3,4,5,6,7,8
 let z be dataframe X1:X1 X2:X2 X3:X3
 normality kurtosis z
+normality kurtosis data=z
 ```
 
 **Implementation:** 
 * Since [[Release 0.2.0 (Chicken Rice)]] for list
 * Since [[Release 0.3.0 (Durian)]] for dataframe
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]] for keyword argument
 
 ***
 
@@ -41,13 +46,16 @@ normality kurtosis z
 
 **Note:** If variable is a data frame, it will perform Jarque Bera test on all values within the data frame.
 
-**Commands:** ```normality {jarquebera|jb} <variable name>```
+**Commands:** 
+* ```normality {jarquebera|jb} <variable name>```
+* ```normality {jarquebera|jb} data=<variable name>```
 
 **Example:**
 * Jarque Bera test from list
 ```
 let x be list 2,3,4,5,6,7,8,9
 normality jarquebera x
+normality jarquebera data=x
 ```
 * Jarque Bera test from data frame
 ```
@@ -56,11 +64,13 @@ let X2 be list 2,3,4,5,6,7
 let X3 be list 3,4,5,6,7,8
 let z be dataframe X1:X1 X2:X2 X3:X3
 normality jarquebera z
+normality jarquebera data=z
 ```
 
 **Implementation:** 
 * Since [[Release 0.2.0 (Chicken Rice)]] for list
 * Since [[Release 0.3.0 (Durian)]] for dataframe
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]] for keyword argument
 
 ***
 
@@ -70,13 +80,16 @@ normality jarquebera z
 
 **Note:** If variable is a data frame, it will perform Shapiro-Wilk test on all values within the data frame.
 
-**Commands:** ```normality {shapirowilk|sw} <variable name>```
+**Commands:** 
+* ```normality {shapirowilk|sw} <variable name>```
+* ```normality {shapirowilk|sw} data=<variable name>```
 
 **Example:**
 * Shapiro-Wilk test from list
 ```
 let x be list 2,3,4,5,6,7,8,9
 normality shapirowilk x
+normality shapirowilk data=x
 ```
 * Shapiro-Wilk test from data frame
 ```
@@ -85,11 +98,13 @@ let X2 be list 2,3,4,5,6,7
 let X3 be list 3,4,5,6,7,8
 let z be dataframe X1:X1 X2:X2 X3:X3
 normality shapirowilk z
+normality shapirowilk data=z
 ```
 
 **Implementation:** 
 * Since [[Release 0.2.0 (Chicken Rice)]] for list
 * Since [[Release 0.3.0 (Durian)]] for dataframe
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]] for keyword argument
 
 ***
 
@@ -99,13 +114,16 @@ normality shapirowilk z
 
 **Note:** If variable is a data frame, it will perform skew test on all values within the data frame.
 
-**Commands:** ```normality skewtest <variable name>```
+**Commands:** 
+* ```normality skewtest <variable name>```
+* ```normality skewtest data=<variable name>```
 
 **Example:**
 * Skew test from list
 ```
 let x be list 2,3,4,5,6,7,8,9
 normality skewtest x
+normality skewtest data=x
 ```
 * Skew test from data frame
 ```
@@ -114,8 +132,10 @@ let X2 be list 2,3,4,5,6,7
 let X3 be list 3,4,5,6,7,8
 let z be dataframe X1:X1 X2:X2 X3:X3
 normality skewtest z
+normality skewtest data=z
 ```
 
 **Implementation:** 
 * Since [[Release 0.2.0 (Chicken Rice)]] for list
 * Since [[Release 0.3.0 (Durian)]] for dataframe
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]] for keyword argument
