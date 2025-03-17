@@ -1,9 +1,6 @@
 Release 0.6.0 (Otoro-Chutoro Continuum), dated xxxxx.
 
 * [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.6.0.zip)
-* [Windows GUI application](https://github.com/mauriceling/sipy/releases/download/v0.6.0/sipy.exe) (Single executable file)
-* [Windows command line application](https://github.com/mauriceling/sipy/releases/download/v0.6.0/sipy_CLI.exe) (Single executable file)
-* [Windows application](https://github.com/mauriceling/sipy/releases/download/v0.6.0/sipy.zip) (Zipped folder containing GUI and command line executable files)
 * [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.6.0)
 
 ### Data Management
@@ -39,6 +36,11 @@ Release 0.6.0 (Otoro-Chutoro Continuum), dated xxxxx.
 **Keyword arguments for correlation (correlate):**
 
 **Keyword arguments for descriptive statistics (describe):**
+* ```describe {kurtosis|kurt} data=<variable_name>```
+* ```describe {skew|sk} data=<variable_name>```
+* ```describe {stdev|stdev.s|s|sd} data=<variable_name>```
+* ```describe se data=<variable_name>```
+* ```describe {var|var.s} data=<variable_name>```
 
 **Keyword arguments for mean (mean):**
 * ```mean {arithmetic|amean|average|avg|mean} data=<variable_name>```
