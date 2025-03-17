@@ -36,6 +36,16 @@ Release 0.6.0 (Otoro-Chutoro Continuum), dated xxxxx.
 * ```compute_effsize r {list|series|tuple|vector} data=<variable name A>,<variable name B>```
 * ```compute_effsize r {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
 
+**Keyword arguments for correlation (correlate):**
+
+**Keyword arguments for descriptive statistics (describe):**
+
+**Keyword arguments for mean (mean):**
+
+**Keyword arguments for normality tests (normality):**
+
+**Keyword arguments for variance tests (variance):**
+
 **R-based regression:**
 * ```rregress {decision_tree|dt} data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
 * ```rregress {elasticnet|elastic|enet} data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
