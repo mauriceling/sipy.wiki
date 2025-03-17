@@ -41,6 +41,9 @@ Release 0.6.0 (Otoro-Chutoro Continuum), dated xxxxx.
 **Keyword arguments for descriptive statistics (describe):**
 
 **Keyword arguments for mean (mean):**
+* ```mean {arithmetic|amean|average|avg|mean} data=<variable_name>```
+* ```mean {geometric|gmean|geo} data=<variable_name>```
+* ```mean {harmonic|hmean|harm} data=<variable_name>```
 
 **Keyword arguments for normality tests (normality):**
 * ```normality kurtosis data=<variable_name>```
