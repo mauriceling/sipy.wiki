@@ -18,7 +18,25 @@ Release 0.6.0 (Otoro-Chutoro Continuum), dated xxxxx.
 * ```anova 1way {dataframe|df|frame|table} wide data=<variable name>```
 * ```anova rm {dataframe|df|frame|table} wide data=<variable name>```
 
-**R-Based Regression:**
+**Keyword arguments for effect size computation (compute_effsize):**
+* ```compute_effsize none {list|series|tuple|vector} data=<variable name A>,<variable name B>```
+* ```compute_effsize none {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
+* ```compute_effsize AUC {list|series|tuple|vector} data=<variable name A>,<variable name B>``` 
+* ```compute_effsize AUC {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
+* ```compute_effsize CLES {list|series|tuple|vector} data=<variable name A>,<variable name B>```
+* ```compute_effsize CLES {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
+* ```compute_effsize cohen {list|series|tuple|vector} data=<variable name A>,<variable name B>```
+* ```compute_effsize cohen {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
+* ```compute_effsize eta-square {list|series|tuple|vector} data=<variable name A>,<variable name B>```
+* ```compute_effsize eta-square {dataframe|df|frame|table} data=wide <variable name>.<series name A>,<variable name>.<series name B>```
+* ```compute_effsize hedges {list|series|tuple|vector} data=<variable name A>,<variable name B>```
+* ```compute_effsize hedges {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
+* ```compute_effsize odds-ratio {list|series|tuple|vector} data=<variable name A>,<variable name B>```
+* ```compute_effsize odds-ratio {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
+* ```compute_effsize r {list|series|tuple|vector} data=<variable name A>,<variable name B>```
+* ```compute_effsize r {dataframe|df|frame|table} wide data=<variable name>.<series name A>,<variable name>.<series name B>```
+
+**R-based regression:**
 * ```rregress {decision_tree|dt} data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
 * ```rregress {elasticnet|elastic|enet} data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
 * ```rregress {gradient_boosting|gb} data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
