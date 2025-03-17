@@ -1,10 +1,10 @@
 **Overarching purpose:** Generate the deterministic equation between independent variables and dependent variable.
 
 The following means are implemented:
-1. [Simple / Multiple Linear Regression](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Regression#simple--multiple-linear-regression)
-1. [Logistic Regression](https://github.com/mauriceling/sipy/wiki/Data-Analysis:-Regression#logistic-regression)
-1. [Decision Tree Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#decision-tree-regression-using-r)
-1. [Elastic Net Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#elastic-net-regression-using-r)
+1. [Simple / Multiple Linear Regression](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#simple--multiple-linear-regression)
+1. [Logistic Regression](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#logistic-regression)
+1. [Decision Tree Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#decision-tree-regression-using-r)
+1. [Elastic Net Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#elastic-net-regression-using-r)
 1. [Gradient Boosting Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#gradient-boosting-regression-using-r)
 1. [Hurdle Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#hurdle-regression-using-r)
 1. [Lasso Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression/_edit#lasso-regression-using-r)
