@@ -15,6 +15,7 @@ The following are implemented:
 
 **Commands:** 
 * ```describe {kurtosis|kurt} <variable name>```
+* ```describe {kurtosis|kurt} data=<variable name>```
 
 **Example:**
 ```
@@ -37,6 +38,7 @@ describe kurtosis data=x
 
 **Commands:** 
 * ```describe se <variable name>```
+* ```describe se data=<variable name>```
 
 **Example:**
 * Standard error from list
@@ -67,6 +69,7 @@ describe se data=z
 
 **Commands:** 
 * ```describe {skew|sk} <variable name>```
+* ```describe {skew|sk} data=<variable name>```
 
 **Example:**
 ```
@@ -87,6 +90,7 @@ describe skew data=x
 
 **Commands:** 
 * ```describe {stdev|stdev.s|sd|s} <variable name>```
+* ```describe {stdev|stdev.s|sd|s} data=<variable name>```
 
 **Example:**
 ```
@@ -107,6 +111,7 @@ describe stdev data=x
 
 **Commands:** 
 * ```describe {var|var.s} <variable name>```
+* ```describe {var|var.s} data=<variable name>```
 
 **Example:**
 ```
