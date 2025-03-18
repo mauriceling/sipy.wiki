@@ -12,7 +12,7 @@ The following means are implemented:
 1. [Inverse Gaussian Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#inverse-gaussian-regression-using-r)
 1. [Lasso Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#lasso-regression-using-r)
 1. [Linear Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#linear-regression-using-r)
-1. [Multinomial Log-Linear Regression (Using R)](hhttps://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#multinomial-log-linear-regression-using-r)
+1. [Multinomial Log-Linear Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#multinomial-log-linear-regression-using-r)
 1. [Negative Binomial Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#negative-binomial-regression-using-r)
 1. [Poisson Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#poisson-regression-using-r)
 1. [Proportional Odds Logistic Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#proportional-odds-logistic-regression-using-r)
