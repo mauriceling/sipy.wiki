@@ -14,6 +14,7 @@ The following means are implemented:
 1. [Linear Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#linear-regression-using-r)
 1. [Negative Binomial Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#negative-binomial-regression-using-r)
 1. [Poisson Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#poisson-regression-using-r)
+1. [Proportional Odds Logistic Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#proportional-odds-logistic-regression-using-r)
 1. [Probit Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#probit-regression-using-r)
 1. [Quasi-Binomial Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#quasi-binomial-regression-using-r)
 1. [Quasi-Poisson Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#quasi-poisson-regression-using-r)
@@ -363,6 +364,30 @@ let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
 let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
 let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
 rregress poisson data=df y=yB x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
+### Proportional Odds Logistic Regression (Using R)
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is categorical; using MASS package.
+
+**Command:** 
+* ```rregress polr data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress polr data=df y=yB x=x1,x2,x3,x4,x5
 ```
 **Implementation:** 
 * Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
