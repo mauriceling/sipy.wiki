@@ -6,13 +6,17 @@ The following means are implemented:
 1. [Complementary Log-Log Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#complementary-log-log-regression-using-r)
 1. [Decision Tree Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#decision-tree-regression-using-r)
 1. [Elastic Net Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#elastic-net-regression-using-r)
+1. [Gamma Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#gamma-regression-using-r)
 1. [Gradient Boosting Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#gradient-boosting-regression-using-r)
 1. [Hurdle Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#hurdle-regression-using-r)
+1. [Inverse Gaussian Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#inverse-gaussian-regression-using-r)
 1. [Lasso Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#lasso-regression-using-r)
 1. [Linear Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#linear-regression-using-r)
 1. [Negative Binomial Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#negative-binomial-regression-using-r)
 1. [Poisson Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#poisson-regression-using-r)
 1. [Probit Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#probit-regression-using-r)
+1. [Quasi-Binomial Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#quasi-binomial-regression-using-r)
+1. [Quasi-Poisson Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#quasi-poisson-regression-using-r)
 1. [Random Forest Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#random-forest-regression-using-r)
 1. [Support Vector Machine Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#support-vector-machine-regression-using-r)
 1. [Support Vector Regression (Using R)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression#support-vector-regression-using-r)
@@ -172,6 +176,30 @@ rregress elasticnet data=df y=yN x=x1,x2,x3,x4,x5
 
 ***
 
+### Gamma Regression (Using R)
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is continuous; using glm package.
+
+**Command:** 
+* ```rregress gamma data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress gamma data=df y=yN x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
 ### Gradient Boosting Regression (Using R)
 **Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is continuous; using gbm package.
 
@@ -217,6 +245,32 @@ rregress hurdle data=df y=yB x=x1,x2,x3,x4,x5
 ```
 **Implementation:** 
 * Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
+### Inverse Gaussian Regression (Using R)
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is continuous; using glm package.
+
+**Command:** 
+* ```rregress {inversegaussian|igaussian} data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress inversegaussian data=df y=yN x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
 
 ### Lasso Regression (Using R)
 **Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is continuous; using glmnet.
@@ -332,6 +386,54 @@ let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
 let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
 let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
 rregress probit data=df y=yB x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
+### Quasi-Binomial Regression (Using R)
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is binary; using glm package.
+
+**Command:** 
+* ```rregress {quasibinom|qbinom|qb} data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress quasibinom data=df y=yB x=x1,x2,x3,x4,x5
+```
+**Implementation:** 
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
+
+***
+
+### Quasi-Poisson Regression (Using R)
+**Purpose:** Generate the regression between independent variables $X_i$ and dependent variable Y, where Y is continuous; using glm package.
+
+**Command:** 
+* ```rregress {quasipoisson|qpoisson|qp} data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n>```
+
+**Examples:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+rregress quasipoisson data=df y=yN x=x1,x2,x3,x4,x5
 ```
 **Implementation:** 
 * Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]]
