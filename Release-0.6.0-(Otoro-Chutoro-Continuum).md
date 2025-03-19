@@ -10,7 +10,7 @@ Release 0.6.0 (Otoro-Chutoro Continuum), dated xxxxx.
 1. ```systest plugin_system```
 
 ### Plugin Sysstem
-1. ```pg <plugin name> [keyword argument for the specfic plugin]```
+1. ```pg <plugin name> [keyword argument for the specific plugin]```
 1. ```pg <plugin name> purpose```
 1. ```pg <plugin name> usage```
 
