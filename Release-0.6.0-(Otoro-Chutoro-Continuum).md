@@ -9,6 +9,11 @@ Release 0.6.0 (Otoro-Chutoro Continuum), dated xxxxx.
 1. ```let <variable_name> be slist <comma-separated values>```
 1. ```systest plugin_system```
 
+### Plugin Sysstem
+1. ```pg <plugin name> [keyword argument for the specfic plugin]```
+1. ```pg <plugin name> purpose```
+1. ```pg <plugin name> usage```
+
 ### Data Analysis
 **Keyword arguments for ANOVA (anova):**
 * ```anova 1way {list|series|tuple|vector} data=<variable name 1>,<variable name 2>, ... ,<variable name N>```
