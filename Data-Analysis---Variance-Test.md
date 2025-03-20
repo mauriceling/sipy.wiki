@@ -12,7 +12,7 @@ The following means are implemented:
 
 **Commands:** 
 * ```variance bartlett {list|series|tuple|vector} <variable name 1> <variable name 2> ... <variable name N>```
-* ```variance bartlett {list|series|tuple|vector} data=<variable name 1>;<variable name 2>; ... ;<variable name N>```
+* ```variance bartlett {list|series|tuple|vector} data=<variable name 1>,<variable name 2>, ... ,<variable name N>```
 * ```variance bartlett {dataframe|df|frame|table} wide <variable name>```
 * ```variance bartlett {dataframe|df|frame|table} wide data=<variable name>```
 
@@ -30,7 +30,7 @@ variance bartlett list X1 X2 X3
 let X1 be list 1,2,3,4,5,6
 let X2 be list 2,3,4,5,6,7
 let X3 be list 3,4,5,6,7,8
-variance bartlett list data=X1;X2;X3
+variance bartlett list data=X1,X2,X3
 ```
 
 * Bartlett's test from dataframe wide using non-keyword arguments
@@ -63,7 +63,7 @@ variance bartlett frame wide data=z
 
 **Commands:** 
 * ```variance fligner {list|series|tuple|vector} <variable name 1> <variable name 2> ... <variable name N>```
-* ```variance fligner {list|series|tuple|vector} data=<variable name 1>;<variable name 2>; ... ;<variable name N>```
+* ```variance fligner {list|series|tuple|vector} data=<variable name 1>,<variable name 2>, ... ,<variable name N>```
 * ```variance fligner {dataframe|df|frame|table} wide <variable name>```
 * ```variance fligner {dataframe|df|frame|table} wide data=<variable name>```
 
@@ -81,7 +81,7 @@ variance fligner list X1 X2 X3
 let X1 be list 1,2,3,4,5,6
 let X2 be list 2,3,4,5,6,7
 let X3 be list 3,4,5,6,7,8
-variance fligner list data=X1;X2;X3
+variance fligner list data=X1,X2,X3
 ```
 
 * Fligner-Killeen's test from dataframe wide using non-keyword arguments
@@ -114,7 +114,7 @@ variance fligner frame wide data=z
 
 **Commands:** 
 * ```variance levene {list|series|tuple|vector} <variable name 1> <variable name 2> ... <variable name N>```
-* ```variance levene {list|series|tuple|vector} data=<variable name 1>;<variable name 2>; ... ;<variable name N>```
+* ```variance levene {list|series|tuple|vector} data=<variable name 1>,<variable name 2>, ... ,<variable name N>```
 * ```variance levene {dataframe|df|frame|table} wide <variable name>```
 * ```variance levene {dataframe|df|frame|table} wide data=<variable name>```
 
@@ -132,7 +132,7 @@ variance levene list X1 X2 X3
 let X1 be list 1,2,3,4,5,6
 let X2 be list 2,3,4,5,6,7
 let X3 be list 3,4,5,6,7,8
-variance levene list data=X1;X2;X3
+variance levene list data=X1,X2,X3
 ```
 
 * Levene's test from dataframe wide using non-keyword arguments
