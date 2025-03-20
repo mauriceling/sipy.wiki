@@ -122,4 +122,4 @@ describe var data=x
 
 **Implementation:** 
 * Since [[Release 0.1.0 (Giant Turtle)]]
-* * Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]] for keyword argument
+* Since [[Release 0.6.0 (Otoro-Chutoro Continuum)]] for keyword argument
