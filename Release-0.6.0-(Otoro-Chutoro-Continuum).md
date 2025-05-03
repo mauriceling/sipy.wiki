@@ -1,4 +1,4 @@
-Release 0.6.0 (Otoro-Chutoro Continuum), dated xxxxx.
+Release 0.6.0 (Otoro-Chutoro Continuum), dated 03 May 2025.
 
 * [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.6.0.zip)
 * [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.6.0)
