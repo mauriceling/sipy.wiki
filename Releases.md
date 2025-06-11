@@ -1,3 +1,4 @@
+1. [[Release 0.7.0 (Keropok)]]
 1. [[Release 0.6.0 (Otoro-Chutoro Continuum)]] dated on 3rd May 2025
 1. [[Release 0.5.0 (Watermelon)]] dated on 17th November 2023
 1. [[Release 0.4.0 (Bubble Tea)]] dated on 10 June 2023
