@@ -6,6 +6,7 @@
    1. [[Data Management]]: Importing and exporting data from external files
    1. Data Analysis: Analyzing the data using statistical and machine learning means
       1. [anova](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ANOVA) (Tests to compare means of 2 or more sets of observations)
+      1. [category](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Category) (Tests for categorical data)
       1. [compute_effsize](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Compute_effsize) (Compute the effect size between 2 sets of observations)
       1. [correlate](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Correlate) (Correlate between 2 sets of observations)
       1. [describe](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Describe) (Describe the data)
