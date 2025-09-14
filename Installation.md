@@ -3,7 +3,7 @@ Welcome and thank you for choosing SiPy. We hope that you will have a pleasant j
 Before we start, you will need to install SiPy. There are 2 methods for installing Sipy:
 
 * [Installation by Forking](#Installation-by-Forking) - Preferred method as it is more thorough but it takes more steps. You will need this if you intend to develop for SiPy; such as, writing new plugins. This will require you to install [Anaconda distribution of Python](https://www.anaconda.com/download).
-* [No Installation Method](#No-Installation-Method) - Results in much slower startup but you do not need a Python installation; hence, useful for purely end-users. The last version for this method is 
+* [No Installation Method](#No-Installation-Method) - Results in much slower startup but you do not need a Python installation; hence, useful for purely end-users. **The last version for this method is [Release 0.5.0 (Watermelon)](https://github.com/mauriceling/sipy/wiki/Release-0.5.0-%28Watermelon%29).**
 
 ***
 
@@ -35,6 +35,8 @@ If you don't see any errors, **CONGRATULATIONS and lets have a drink**.
 ***
 
 # <a name="No-Installation-Method">No Installation Method</a>
+
+**The last version for this method is [Release 0.5.0 (Watermelon)](https://github.com/mauriceling/sipy/wiki/Release-0.5.0-%28Watermelon%29).**
 
 1. Go to SiPy release page - https://github.com/mauriceling/sipy/releases
 1. Find the latest release (assuming that the latest release is v0.5.0), click on the corresponding "Assets".
