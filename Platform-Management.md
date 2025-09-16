@@ -12,7 +12,7 @@ The following sets of commands are implemented:
 **Purpose:** Manage SiPy environment.
 
 **Commands:**
-Implemented since [[Release 0.7.0 (Keropok)]].
+1. ```environment combine``` to combine environmental variable (for display and diagnostic purposes). Implemented since [[Release 0.7.0 (Keropok)]].
 ***
 
 ### Set
