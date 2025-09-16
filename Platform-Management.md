@@ -9,7 +9,7 @@ The following sets of commands are implemented:
 ***
 
 ### Environment
-**Purpose:** 
+**Purpose:** Manage SiPy environment.
 
 **Commands:**
 Implemented since [[Release 0.7.0 (Keropok)]].
