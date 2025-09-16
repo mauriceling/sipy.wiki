@@ -16,6 +16,7 @@ Release 0.7.0 (Keropok), dated xxx.
 
 ### Platform Management
 1. ```environment combine```
+1. ```environment load path=<file path of saved environment> format=<format>```
 1. ```environment save name=<name to save to> format=<format to save as>```
 
 **Tidbits:** This code name, Keropok, was given by Alex Tang.
