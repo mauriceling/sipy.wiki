@@ -3,6 +3,8 @@ Release 0.6.0 (Otoro-Chutoro Continuum), dated 03 May 2025.
 * [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.6.0.zip)
 * [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.6.0)
 
+**Reference for Release 0.6.0 (Otoro-Chutoro Continuum):** Tan, NTF, Mugundhan, M, Liu, T, Tan, RYH, Tang, AY, Sim, BJH, Tan, JZH, Ling, MHT. 2025. [SiPy – Bringing Python and R to the End-User in a Plugin-Extensible System](https://github.com/mauriceling/mauriceling.github.io/wiki/SiPy-%E2%80%93-Bringing-Python-and-R-to-the-End-User-in-a-Plugin-Extensible-System). Medicon Medical Sciences 8(6): 32-41.
+
 ### Data Management
 1. ```let <variable_name> be clist <comma-separated values>```
 1. ```let <variable_name> be dlist <comma-separated values>```
