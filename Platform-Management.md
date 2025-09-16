@@ -1,10 +1,18 @@
 Overarching purpose: Operations / commands to view / change the behaviour of SiPy.
 
 The following sets of commands are implemented:
+1. [environment](https://github.com/mauriceling/sipy/wiki/Platform-Management#environment)
 1. [set](https://github.com/mauriceling/sipy/wiki/Platform-Management#set)
 1. [show](https://github.com/mauriceling/sipy/wiki/Platform-Management#show)
 1. [systest](https://github.com/mauriceling/sipy/wiki/Platform-Management#systest)
 
+***
+
+### Environment
+**Purpose:** 
+
+**Commands:**
+Implemented since [[Release 0.7.0 (Keropok)]].
 ***
 
 ### Set
