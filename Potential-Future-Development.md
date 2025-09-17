@@ -12,6 +12,5 @@ This is a list of potential future work that can be carried out for SiPy.
 1. **Bayesian Analysis:** Bayesian Regression, Bayesian ANOVA, Markov Chain Monte Carlo (MCMC), Bayesian Network Analysis, Posterior Probability Analysis
 
 ### Data Management
-1. Import and export data from and to various file formats: CSV, HDF5, Parquet, JSON
-1. Changing data from from long to wide and wide to long
+1. Import and export data from and to various file formats: HDF5, Parquet, JSON
 1. Data checks: Duplicated data, Missing values
