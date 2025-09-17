@@ -4,6 +4,10 @@ Release 0.7.0 (Keropok), dated xxx.
 * [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.7.0.zip)
 * [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.7.0)
 
+### Data Management
+1. ```read csv <variable_name> from <file_name>```
+1. ```read csv <variable_name> from <URL>```
+
 ### Data Analysis
 **R-based ANOVA:**
 1. ```ranova ancova data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n> covariates=<covariate 1>,<covariate 2>, ..., <covariate 3> [posthoc=<posthoc test 1>,<posthoc test 2>, ..., <posthoc test 3>] [plots=<plots 1>, <plots 2>, ..., <plots 3>]```
