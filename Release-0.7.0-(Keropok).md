@@ -16,6 +16,9 @@ Release 0.7.0 (Keropok), dated xxx.
 
 ### Platform Management
 1. ```environment combine```
+1. ```environment del-all```
+1. ```environment del-data <data name>```
+1. ```environment del-item <history number>``` 
 1. ```environment load path=<file path of saved environment> format=<format>```
 1. ```environment save name=<name to save to> format=<format to save as>```
 
