@@ -131,7 +131,7 @@ let d1 be dataframe K:key X1:x1 X2:x2
 let y be list 3,4,5,6,7
 let d2 be dataframe K:key Y:y
 let m1 merge d1 d2 on=K how=inner
-let m2 merge d1 d2 on=K how=cross
+let m2 merge d1 d2 how=cross
 ```
 
 **Implementation:** Since [[Release 0.7.0 (Keropok)]]
