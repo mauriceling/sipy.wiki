@@ -8,6 +8,7 @@ The following commands are implemented:
 1. [let: be: number](https://github.com/mauriceling/sipy/wiki/Data-Management#let-be-number)
 1. [let: from: frame](https://github.com/mauriceling/sipy/wiki/Data-Management#let-from-frame)
 1. [let: melt](https://github.com/mauriceling/sipy/wiki/Data-Management#let-melt)
+1. [let: merge](https://github.com/mauriceling/sipy/wiki/Data-Management#let-merge)
 1. [let: pivot](https://github.com/mauriceling/sipy/wiki/Data-Management#let-pivot)
 1. [read: csv](https://github.com/mauriceling/sipy/wiki/Data-Management#read-csv)
 1. [read: excel](https://github.com/mauriceling/sipy/wiki/Data-Management#read-excel)
@@ -113,6 +114,28 @@ let m melt z factor_name=factor value_name=value
 ```
 
 **Implementation:** Since [[Release 0.5.0 (Watermelon)]]
+
+***
+
+### let: merge
+**Purpose:** Join 2 data frames by matching columns (similar to SQL joins)
+
+**Commands:** ```let <new_variable_name> merge <existing_variable_name A> <existing_variable_name B> on=<column to merge on> how=<type of merge>```
+
+**Example:**
+```
+let key be slist A,B,C,D,E
+let x1 be list 1,2,3,4,5
+let x2 be list 2,3,4,5,6
+let d1 be dataframe K:key X1:x1 X2:x2
+let y be list 3,4,5,6,7
+let d2 be dataframe K:key Y:y
+let m1 merge d1 d2 on=K how=inner
+let m2 merge d1 d2 on=K how=cross
+```
+
+**Implementation:** Since [[Release 0.7.0 (Keropok)]]
+
 
 ***
 
