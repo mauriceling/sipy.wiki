@@ -25,7 +25,7 @@
 1. [[Releases]]
 1. [Contributor's Code of Conduct](https://github.com/mauriceling/sipy/blob/main/CODE_OF_CONDUCT.md#contributor-covenant-code-of-conduct)
 1. [[Developers and Contributors]]
-1. [Number of Downloads](https://hanadigital.github.io/grev/?user=mauriceling&repo=sipy)
+<!-- 1. [Number of Downloads](https://hanadigital.github.io/grev/?user=mauriceling&repo=sipy)) -->
 
 ***
 ### References
