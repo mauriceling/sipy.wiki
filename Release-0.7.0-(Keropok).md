@@ -5,6 +5,7 @@ Release 0.7.0 (Keropok), dated xxx.
 * [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.7.0)
 
 ### Data Management
+1. ```let <new_variable_name> pivot <existing_variable_name> columns=<column to pivot> values=<values column>```
 1. ```read csv <variable_name> from <file_name>```
 1. ```read csv <variable_name> from <URL>```
 
