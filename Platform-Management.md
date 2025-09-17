@@ -13,6 +13,9 @@ The following sets of commands are implemented:
 
 **Commands:**
 1. ```environment combine``` to combine environment variable (for display and diagnostic purposes). Implemented since [[Release 0.7.0 (Keropok)]].
+1. ```environment del-all``` to clear all command history, data, and results. Implemented since [[Release 0.7.0 (Keropok)]].
+1. ```environment del-data <data name>``` to delete a data variable. Implemented since [[Release 0.7.0 (Keropok)]].
+1. ```environment del-item <history number>``` to delete a command history and its associated result. Implemented since [[Release 0.7.0 (Keropok)]].
 1. ```environment load path=<file path of saved environment> format=<format>``` to load workspace (commands, data, and history) from a file. Implemented since [[Release 0.7.0 (Keropok)]].
 1. ```environment save name=<name to save to> format=<format to save as>``` to save workspace (commands, data, and history) into a file. Implemented since [[Release 0.7.0 (Keropok)]].
 
