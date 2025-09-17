@@ -8,6 +8,7 @@ The following commands are implemented:
 1. [let: be: number](https://github.com/mauriceling/sipy/wiki/Data-Management#let-be-number)
 1. [let: from: frame](https://github.com/mauriceling/sipy/wiki/Data-Management#let-from-frame)
 1. [let: melt](https://github.com/mauriceling/sipy/wiki/Data-Management#let-melt)
+1. [read: csv](https://github.com/mauriceling/sipy/wiki/Data-Management#read-csv)
 1. [read: excel](https://github.com/mauriceling/sipy/wiki/Data-Management#read-excel)
 
 ***
@@ -110,6 +111,27 @@ let m melt z factor_name=factor value_name=value
 ```
 
 **Implementation:** Since [[Release 0.5.0 (Watermelon)]]
+
+***
+
+### read: csv
+**Purpose:** Read data from CSV data source.
+
+**Commands:** 
+1. ```read csv <variable_name> from <file_name>```
+1. ```read csv <variable_name> from <URL>```
+
+**Example:** Import random_5_samples.csv in ./data folder as random_5_csv variable
+```
+read csv random_5_csv from data/random_5_samples.csv
+```
+**Example:** Import CSV from a URL
+```
+read csv europop from https://raw.githubusercontent.com/softhints/Pandas-Exercises-Projects/refs/heads/main/data/europe_pop.csv
+```
+ 
+**Implementation:** Since [[Release 0.7.0 (Keropok)]]
+
 ***
 
 ### read: excel
