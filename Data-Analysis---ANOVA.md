@@ -126,7 +126,7 @@ ranova anova data=surdata y=age x=stage,sex posthoc=lsd,tukey
 **Purpose:** Performs Kruskal-Wallis test
 
 **Commands:** 
-* ```ranova kruskal data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n> [posthoc=<posthoc test 1>,<posthoc test 2>, ..., <posthoc test 3>] [plots=<plots 1>, <plots 2>, ..., <plots 3>]```
+* ```ranova kruskal data=<dataframe> y=<dependent variable> x=<independent variable> [posthoc=<posthoc test 1>,<posthoc test 2>, ..., <posthoc test 3>] [plots=<plots 1>, <plots 2>, ..., <plots 3>]```
 
 **Examples:**
 * From data frame
@@ -308,7 +308,7 @@ anova rm dataframe wide data=z
 **Purpose:** Performs Welch test for 2 or more samples
 
 **Commands:** 
-* ```ranova welch data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n> [posthoc=<posthoc test 1>,<posthoc test 2>, ..., <posthoc test 3>] [plots=<plots 1>, <plots 2>, ..., <plots 3>]```
+* ```ranova welch data=<dataframe> y=<dependent variable> x=<independent variable> [posthoc=<posthoc test 1>,<posthoc test 2>, ..., <posthoc test 3>] [plots=<plots 1>, <plots 2>, ..., <plots 3>]```
 
 **Examples:**
 * From data frame
