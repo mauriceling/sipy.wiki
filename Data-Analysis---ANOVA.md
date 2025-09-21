@@ -4,6 +4,7 @@ The following means are implemented:
 1. [1way (1-way ANOVA)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ANOVA#1way-1-way-anova)
 1. [ancova](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ANOVA#ancova-using-r)
 1. [anova](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ANOVA#anova-using-r)
+1. [friedman](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ANOVA#friedman-friedman-test-using-r)
 1. [kruskal (Kruskal-Wallis test, which is a non-parametric version of 1-way ANOVA)](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ANOVA#kruskal-kruskal-wallis-test-using-r)
 1. [mancova](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ANOVA#mancova-using-r)
 1. [manova](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ANOVA#manova-using-r)
@@ -122,6 +123,36 @@ ranova anova data=surdata y=age x=stage,sex posthoc=lsd,tukey
 
 ***
 
+### friedman (friedman test) (Using R)
+**Purpose:** Performs Friedman test
+
+**Commands:** 
+* ```ranova friedman data=<dataframe> y=<dependent variable> x=<independent variable> [posthoc=<posthoc test 1>,<posthoc test 2>, ..., <posthoc test 3>] [plots=<plots 1>, <plots 2>, ..., <plots 3>]```
+
+**Examples:**
+* From data frame
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB yC:yC x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+ranova friedman data=df y=yN x=yC posthoc=lsd
+```
+* From file
+```
+read excel surdata from data/survival_dataset.xlsx data
+ranova friedman data=surdata y=age x=stage posthoc=lsd
+```
+
+**Implementation:** [[Release 0.7.0 (Keropok)]]
+
+***
+
 ### kruskal (Kruskal-Wallis test) (Using R)
 **Purpose:** Performs Kruskal-Wallis test
 
@@ -146,7 +177,6 @@ ranova kruskal data=df y=yN x=yC posthoc=lsd
 ```
 read excel surdata from data/survival_dataset.xlsx data
 ranova kruskal data=surdata y=age x=stage posthoc=lsd
-ranova kruskal data=surdata y=age x=stage,sex posthoc=lsd,tukey
 ```
 
 **Implementation:** [[Release 0.7.0 (Keropok)]]
