@@ -1,8 +1,9 @@
 Release 0.7.0 (Keropok), dated xxx.
 
-
 * [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.7.0.zip)
 * [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.7.0)
+
+If you are on Mac OSX or Linux, you will need to have [R](https://www.r-project.org/) installed separately, and able to launch R via Terminal.
 
 ### Data Management
 1. ```let <new_variable_name> merge <existing_variable_name A> <existing_variable_name B> on=<column to merge on> how=<type of merge>```
