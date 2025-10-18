@@ -22,6 +22,23 @@ If you are on Mac OSX or Linux, you will need to have [R](https://www.r-project.
 1. ```ranova permutation data=<dataframe> y=<dependent variable> x=<independent variable 1>,<independent variable 2>, ..., <independent variable n> [posthoc=<posthoc test 1>,<posthoc test 2>, ..., <posthoc test 3>] [plots=<plots 1>, <plots 2>, ..., <plots 3>]```
 1. ```ranova welch data=<dataframe> y=<dependent variable> x=<independent variable> [posthoc=<posthoc test 1>,<posthoc test 2>, ..., <posthoc test 3>] [plots=<plots 1>, <plots 2>, ..., <plots 3>]```
 
+**R-based Survival Analysis:**
+1. ```rsurvival aft data=<dataframe> time=<time> event=<event> covariates=<cov1,cov2,...>```
+1. ```rsurvival {competing|competing-risks} data=<dataframe> time=<time> event=<event> cause=<cause> [covariates=<...>] [group=<group>]```
+1. ```rsurvival {cox|coxph} data=<dataframe> time=<time> event=<event> covariates=<cov1,cov2,...>```
+1. ```rsurvival {coxint|cox-interaction} data=<dataframe> time=<time> event=<event> covariates=<cov1:cov2,...>```
+1. ```rsurvival {expaft|exponential-aft} data=<dataframe> time=<time> event=<event> covariates=<cov1,cov2,...>```
+1. ```rsurvival {frailtycox|frailty-cox} data=<dataframe> time=<time> event=<event> group=<frailty_group> covariates=<cov1,cov2,...>```
+1. ```rsurvival {intcens|interval-censored} data=<dataframe> time1=<time1> time2=<time2> event=<event> [group=<group>]```
+1. ```rsurvival {intnp|interval-np} data=<dataframe> time1=<time1> time2=<time2> event=<event> group=<group>```
+1. ```rsurvival {intpar|interval-par} data=<dataframe> time1=<time1> time2=<time2> event=<event> covariates=<...> [dist=<weibull>]```
+1. ```rsurvival {intsp|interval-sp} data=<dataframe> time1=<time1> time2=<time2> event=<event> covariates=<...>```
+1. ```rsurvival {int-aft|interval-aft} data=<dataframe> time1=<time1> time2=<time2> event=<event> covariates=<...>```
+1. ```rsurvival {km|kaplan|kaplan-meier} data=<dataframe> time=<time> event=<event> group=<group>```
+1. ```rsurvival {ltcox|left-truncated-cox} data=<dataframe> entry=<entry> time=<time> event=<event> covariates=<cov1,cov2,...>```
+1. ```rsurvival {logrank|log-rank} data=<dataframe> time=<time> event=<event> group=<group>```
+1. ```rsurvival {tdcox|time-dependent-cox} data=<dataframe> time=<time> event=<event> covariates=<timevarying,...>```
+
 ### Platform Management
 1. ```environment combine```
 1. ```environment del-all```
