@@ -26,7 +26,7 @@ If you are on Mac OSX or Linux, you will need to have [R](https://www.r-project.
 1. ```rsurvival aft data=<dataframe> time=<time> event=<event> covariates=<cov1,cov2,...>```
 1. ```rsurvival {competing|competing-risks} data=<dataframe> time=<time> event=<event> cause=<cause> [covariates=<...>] [group=<group>]```
 1. ```rsurvival {cox|coxph} data=<dataframe> time=<time> event=<event> covariates=<cov1,cov2,...>```
-1. ```rsurvival {coxint|cox-interaction} data=<dataframe> time=<time> event=<event> covariates=<cov1:cov2,...>```
+1. ```rsurvival {coxint|cox-interaction} data=<dataframe> time=<time> event=<event> covariates=<cov1,cov2,...>```
 1. ```rsurvival {expaft|exponential-aft} data=<dataframe> time=<time> event=<event> covariates=<cov1,cov2,...>```
 1. ```rsurvival {frailtycox|frailty-cox} data=<dataframe> time=<time> event=<event> group=<frailty_group> covariates=<cov1,cov2,...>```
 1. ```rsurvival {intcens|interval-censored} data=<dataframe> time1=<time1> time2=<time2> event=<event> [group=<group>]```
