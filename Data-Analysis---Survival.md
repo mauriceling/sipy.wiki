@@ -223,7 +223,7 @@ rsurvival expaft data=surdata time=time_months event=status covariates=arm,age,s
 **Purpose:** Performs Cox PH model with interaction model (e.g., group * age) analysis
 
 **Commands:** 
-* ```rsurvival {coxint|cox-interaction} data=<dataframe> time=<time> event=<event> covariates=<cov1:cov2,...>```
+* ```rsurvival {coxint|cox-interaction} data=<dataframe> time=<time> event=<event> covariates=<cov1,cov2,...>```
 
 **Examples:**
 * From data frame
@@ -237,12 +237,12 @@ let group be slist A,A,A,B,B,B,A,B,B,A
 let age be clist 30,45,38,50,60,41,33,55,48,36
 let sex be slist M,F,M,F,F,M,M,F,M,F
 let df be dataframe entry:entry time:time time1:time1 time2:time2 event:event group:group age:age sex:sex
-rsurvival coxint data=df time=time event=event covariates=age,sex, group:age,group:sex
+rsurvival coxint data=df time=time event=event covariates=age,sex,group
 ```
 * From file
 ```
 read excel surdata from data/survival_dataset.xlsx data
-rsurvival coxint data=surdata time=time_months event=status covariates=age,sex,stage, arm:age
+rsurvival coxint data=surdata time=time_months event=status covariates=age,sex,stage
 ```
 
 **Implementation:** [[Release 0.7.0 (Keropok)]]
