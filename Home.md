@@ -2,6 +2,7 @@
 
 1. [[Genesis and History]]
 1. [[Installation]]
+1. [[How to Run SiPy]]
 1. List of Commands
    1. [[Data Management]]: Importing and exporting data from external files
    1. Data Analysis: Analyzing the data using statistical and machine learning means
