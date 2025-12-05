@@ -1,4 +1,4 @@
-Release 0.7.0 (Keropok), dated xxx.
+Release 0.7.0 (Keropok), dated 05 December 2025.
 
 * [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.7.0.zip)
 * [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.7.0)
