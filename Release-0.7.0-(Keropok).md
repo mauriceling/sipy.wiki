@@ -1,7 +1,7 @@
 Release 0.7.0 (Keropok), dated 05 December 2025.
 
-* [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.7.0.zip)
-* [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.7.0)
+* [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.7.1.zip)
+* [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.7.1)
 
 If you are on Mac OSX or Linux, you will need to have [R](https://www.r-project.org/) installed separately, and able to launch R via Terminal.
 
