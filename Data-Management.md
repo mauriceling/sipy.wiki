@@ -103,7 +103,7 @@ let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
 let df csv dummyData.csv
 ```
 
-**Implementation:** Since [[[Release 0.8.0 (Mango Yoghurt Cake)]]
+**Implementation:** Since [[Release 0.8.0 (Mango Yoghurt Cake)]]
 
 ***
 
