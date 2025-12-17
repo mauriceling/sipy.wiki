@@ -7,6 +7,7 @@ Release 0.8.0 (Mango Yoghurt Cake), dated xxx.
 If you are on Mac OSX or Linux, you will need to have [R](https://www.r-project.org/) installed separately, and able to launch R via Terminal.
 
 ### Data Management
+* ```let <variable_name> csv <file name>```
 
 ### Platform Management
 
