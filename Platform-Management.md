@@ -2,6 +2,7 @@ Overarching purpose: Operations / commands to view / change the behaviour of SiP
 
 The following sets of commands are implemented:
 1. [environment](https://github.com/mauriceling/sipy/wiki/Platform-Management#environment)
+1. [execute](https://github.com/mauriceling/sipy/wiki/Platform-Management#execute)
 1. [set](https://github.com/mauriceling/sipy/wiki/Platform-Management#set)
 1. [show](https://github.com/mauriceling/sipy/wiki/Platform-Management#show)
 1. [systest](https://github.com/mauriceling/sipy/wiki/Platform-Management#systest)
@@ -18,6 +19,15 @@ The following sets of commands are implemented:
 1. ```environment del-item <history number>``` to delete a command history and its associated result. Implemented since [[Release 0.7.0 (Keropok)]].
 1. ```environment load path=<file path of saved environment> format=<format>``` to load workspace (commands, data, and history) from a file. Implemented since [[Release 0.7.0 (Keropok)]].
 1. ```environment save name=<name to save to> format=<format to save as>``` to save workspace (commands, data, and history) into a file. Implemented since [[Release 0.7.0 (Keropok)]].
+
+***
+
+### Execute
+**Purpose:** Performs external script execution.
+
+**Commands:**
+1. ```execute r <script path> {keyword parameters to the script file}``` to execute an R script. For example, ```execute r example_scripts\\r_lm.R inputfile=example_scripts\\lm_data.csv formula="yN ~ x1 + x2 + x3 + x4 + x5"```. Implemented since [[Release 0.8.0 (Mango Yoghurt Cake)]].
+1. ```execute julia <script path> {keyword parameters to the script file}``` to execute a Julia script. For example, ```execute julia example_scripts\\julia_lm.jl inputfile=example_scripts\\lm_data.csv response=yN predictors="x1,x2,x3,x4,x5"```. Implemented since [[Release 0.8.0 (Mango Yoghurt Cake)]].
 
 ***
 
