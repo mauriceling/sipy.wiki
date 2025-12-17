@@ -4,7 +4,7 @@ Release 0.8.0 (Mango Yoghurt Cake), dated xxx.
 * [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.8.0.zip)
 * [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.8.0)
 
-If you are on Mac OSX or Linux, you will need to have [R](https://www.r-project.org/) installed separately, and able to launch R via Terminal.
+If you are on Mac OSX or Linux, you will need to have [R](https://www.r-project.org/) and [Julia](https://julialang.org/) installed separately, and able to launch them via Terminal.
 
 ### Data Management
 1. ```let <variable_name> csv <file name>```
