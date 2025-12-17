@@ -6,6 +6,7 @@ The following commands are implemented:
 1. [let: be: dlist](https://github.com/mauriceling/sipy/wiki/Data-Management#let-be-dlist)
 1. [let: be: slist](https://github.com/mauriceling/sipy/wiki/Data-Management#let-be-slist)
 1. [let: be: number](https://github.com/mauriceling/sipy/wiki/Data-Management#let-be-number)
+1. [let: csv](https://github.com/mauriceling/sipy/wiki/Data-Management#let-csv)
 1. [let: from: frame](https://github.com/mauriceling/sipy/wiki/Data-Management#let-from-frame)
 1. [let: melt](https://github.com/mauriceling/sipy/wiki/Data-Management#let-melt)
 1. [let: merge](https://github.com/mauriceling/sipy/wiki/Data-Management#let-merge)
@@ -80,6 +81,29 @@ let x be number 2
 ```
 
 **Implementation:** Since [[Release 0.1.0 (Giant Turtle)]]
+
+***
+
+### let: csv
+**Purpose:** Save a dataframe into a CSV file.
+
+**Commands:** ```let <variable_name> csv <file name>```
+
+**Example:**
+```
+let yN be clist 1.2, 2.3, 3.1, 4.8, 5.6, 6.2, 7.9, 8.4, 9.7, 10.5
+let yB be dlist 1, 0, 1, 0, 1, 0, 1, 1, 0, 1
+let yC be slist A, B, C, A, B, C, A, B, C, A
+let x1 be clist 2, 3, 5, 7, 11, 13, 17, 19, 23, 29
+let x2 be clist 1, 4, 9, 16, 25, 36, 49, 64, 81, 100
+let x3 be clist 5, 8, 6, 10, 12, 14, 18, 20, 24, 30
+let x4 be clist 3.1, 5.2, 2.7, 8.6, 9.1, 4.4, 7.8, 6.5, 10.2, 11.3
+let x5 be clist 100, 90, 80, 70, 60, 50, 40, 30, 20, 10
+let df be dataframe yN:yN yB:yB x1:x1 x2:x2 x3:x3 x4:x4 x5:x5
+let df csv dummyData.csv
+```
+
+**Implementation:** Since [[[Release 0.8.0 (Mango Yoghurt Cake)]]
 
 ***
 
