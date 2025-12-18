@@ -28,6 +28,7 @@ The following sets of commands are implemented:
 **Commands:**
 1. ```execute r <script path> {keyword parameters to the script file}``` to execute an R script. For example, ```execute r example_scripts\\r_lm.R inputfile=example_scripts\\lm_data.csv formula="yN ~ x1 + x2 + x3 + x4 + x5"```. Implemented since [[Release 0.8.0 (Mango Yoghurt Cake)]].
 1. ```execute julia <script path> {keyword parameters to the script file}``` to execute a Julia script. For example, ```execute julia example_scripts\\julia_lm.jl inputfile=example_scripts\\lm_data.csv response=yN predictors="x1,x2,x3,x4,x5"```. Implemented since [[Release 0.8.0 (Mango Yoghurt Cake)]].
+1. ```execute python <script path> {keyword parameters to the script file}``` to execute an Python script. For example, ```execute python example_scripts\python_lm.py inputfile=example_scripts\lm_data.csv response=yN predictors="x1,x2,x3,x4,x5"```. Implemented since [[Release 0.8.0 (Mango Yoghurt Cake)]].
 
 ***
 
