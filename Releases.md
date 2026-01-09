@@ -1,4 +1,4 @@
-1. [[Release 0.8.0 (Mango Yoghurt Cake)]]
+1. [[Release 0.8.0 (Mango Yoghurt Cake)]] dated on 09 January 2026
 1. [[Release 0.7.0 (Keropok)]] dated on 05 December 2025
 1. [[Release 0.6.0 (Otoro-Chutoro Continuum)]] dated on 03 May 2025
 1. [[Release 0.5.0 (Watermelon)]] dated on 17 November 2023
