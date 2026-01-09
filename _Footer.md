@@ -1,1 +1,1 @@
-Copyright (C) 2022-2025, Maurice HT Ling (on behalf of SiPy Team)
+Copyright (C) 2022-2026, Maurice HT Ling (on behalf of SiPy Team)
