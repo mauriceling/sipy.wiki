@@ -1,5 +1,3 @@
-# SiPy Kernel for Jupyter Notebook / JupyterLab
-
 ## Overview
 
 The SiPy kernel provides a Jupyter Notebook and JupyterLab interface to the SiPy interactive shell. Rather than re-implementing Python semantics or introducing a notebook-specific execution model, the kernel exposes SiPy’s existing REPL behaviour directly within Jupyter. Each notebook cell is interpreted as a sequence of SiPy commands, executed line-by-line, with outputs captured and rendered using standard Jupyter mechanisms.
