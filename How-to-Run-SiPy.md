@@ -21,6 +21,8 @@ SiPy: 1 >>>
 
 To launch the basic GUI, use ```python sipy.py bgui``` instead of ```python sipy.py```.
 
+To launch the JupyterLab with SiPy kernel, use ```python sipy.py jupyter``` instead of ```python sipy.py```.
+
 ### Scripting System
 1. The command format to execute a script is ```python sipy.py script_execute <relative path to script>```. For example; to execute test script for normality test (file path = ```test_scripts\normality.sipy```), the command will be ```python sipy.py script_execute test_scripts\normality.sipy```. Similarly, to run all of the available tests will be ```python sipy.py script_execute test_scripts\all-test.sipy```. 
 1. If there is a requirement to generate a merged script, ```script_merge``` option should be used. For example, ```python sipy.py script_merge test_scripts\all-test.sipy``` will merge all the test scripts into one big test script file but it will just be printed in the screen. To save the merged script, just pipe it out as ```python sipy.py script_merge test_scripts\all-test.sipy > merged_test_file.sipy```.
