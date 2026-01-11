@@ -20,6 +20,7 @@
    1. [[Platform Management]]: Commands to show and manage the behaviour of SiPy
    1. [[Plugin System]]: How to execute a plugin
 1. [[SiPy Scripting]]
+1. [SiPy Kernel for Jupyter Notebook / JupyterLab](https://github.com/mauriceling/sipy/blob/main/sipy_kernel/kernel_readme.MD)
 1. Development Guides
    1. [[How to Develop a Plugin]]
 1. [[Wide Dataframe vs Long Dataframe]]
