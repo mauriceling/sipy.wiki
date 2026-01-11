@@ -54,17 +54,10 @@ The kernel exposes a small set of session-level commands that control kernel beh
 
 Supported commands:
 
-- `session.get_timeout`  
-  Display the current execution timeout (in seconds)
-
-- `session.set_timeout = <int>`  
-  Set the maximum execution time for a cell
-
-- `session.get_cwd`  
-  Display the current working directory
-
-- `session.set_cwd = <path>`  
-  Change the working directory for subsequent execution
+- `session.get_timeout` Display the current execution timeout (in seconds)
+- `session.set_timeout = <int>` Set the maximum execution time for a cell
+- `session.get_cwd` Display the current working directory
+- `session.set_cwd = <path>` Change the working directory for subsequent execution
 
 ---
 
