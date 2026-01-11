@@ -28,7 +28,7 @@ Before we start, you will need to install SiPy. There are 2 methods for installi
     1. Launch Anaconda Prompt from Start. By default, this will enable a Python Virtual Environment called "base".
     1. Activate "sipy" virtual environment by executing `conda activate sipy`.
     1. Go to SiPy folder within command line.
-    1. Launch SiPy command line version by executing `python sipy.py shell`, or SiPy GUI version by executing `python sipy.py`.
+    1. Launch SiPy command line version by executing `python sipy.py`, or SiPy basic GUI version by executing `python sipy.py bgui`.
 
 If you don't see any errors, **CONGRATULATIONS and lets have a drink**.
 
