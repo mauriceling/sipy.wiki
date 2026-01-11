@@ -1,5 +1,4 @@
-Release 0.8.0 (Mango Yoghurt Cake), dated xxx.
-
+Release 0.8.0 (Mango Yoghurt Cake), dated 09 January 2026.
 
 * [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.8.0.zip)
 * [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.8.0)
