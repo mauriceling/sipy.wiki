@@ -4,3 +4,5 @@ Release 0.9.0 (Chocolate Banana Muffin), dated xxx.
 * [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.9.0)
 
 If you are on Mac OSX or Linux, you will need to have [R](https://www.r-project.org/) and [Julia](https://julialang.org/) installed separately, and able to launch them via Terminal.
+
+The most important part of Release 0.9.0 (Chocolate Banana Muffin) is the implementation and release of [[SiPy Kernel for Jupyter Notebook / JupyterLab]].
