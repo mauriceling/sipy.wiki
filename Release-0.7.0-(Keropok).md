@@ -5,7 +5,7 @@ Release 0.7.0 (Keropok), dated 05 December 2025.
 
 If you are on Mac OSX or Linux, you will need to have [R](https://www.r-project.org/) installed separately, and able to launch R via Terminal.
 
-Reference: Ambel, W, Ling, MHT. 2026. [SiPy 0.7.0 – R-Based ANOVA and Survival Analyses](https://github.com/mauriceling/mauriceling.github.io/wiki/SiPy-0.7.0-%E2%80%93-R-Based-ANOVA-and-Survival-Analyses). Open Access Journal of Science 9: 1-5.
+**Reference:** Ambel, W, Ling, MHT. 2026. [SiPy 0.7.0 – R-Based ANOVA and Survival Analyses](https://github.com/mauriceling/mauriceling.github.io/wiki/SiPy-0.7.0-%E2%80%93-R-Based-ANOVA-and-Survival-Analyses). Open Access Journal of Science 9: 1-5.
 
 ### Data Management
 1. ```let <new_variable_name> merge <existing_variable_name A> <existing_variable_name B> on=<column to merge on> how=<type of merge>```
