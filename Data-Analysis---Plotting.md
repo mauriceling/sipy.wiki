@@ -3,12 +3,12 @@
 The following means are implemented:
 1. [boxplot](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Plotting#boxplot)
 1. [histplot](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Plotting#histplot)
-1. [scatterplot]
+1. [scatterplot](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Plotting#scatterplot)
 
 ***
 
 ### boxplot
-**Purpose:** Generating boxplot using [Seaborn](https://seaborn.pydata.org/) 
+**Purpose:** Generating box plot using [Seaborn](https://seaborn.pydata.org/) 
 
 **Commands:** 
 * ```plot boxplot {dataframe|df|frame|table} <variable name> x=<column name> y=<column name>```
@@ -66,3 +66,33 @@ plot histplot dataframe data=df.y bins=10 kde=true
 ```
 
 **Implementation:**  Since [[Release 0.9.0 (Chocolate Banana Muffin)]]
+
+***
+
+### scatterplot
+**Purpose:** Generating scatter plot using [Seaborn](https://seaborn.pydata.org/) 
+
+**Commands:** 
+* ```plot scatterplot {dataframe|df|frame|table} <variable name> x=<column name> y=<column name>```
+* ```plot scatterplot {dataframe|df|frame|table} data=<variable name> x=<column name> y=<column name>```
+* ```plot scatterplot {dataframe|df|frame|table} data=<variable name> x=<column name> y=<column name> hue=<column name> size=<column name> palette=<palette name> ...```
+
+**Examples:**
+* Using non-keyword arguments
+```
+let x be list 1,2,3,4,5
+let y be list 2,4,6,8,10
+let df be dataframe x:x y:y
+plot scatterplot dataframe df x=x y=y
+```
+* Using keyword arguments
+```
+let x be list 1,2,3,4,5
+let y be list 2,4,6,8,10
+let df be dataframe x:x y:y
+plot scatterplot dataframe data=df x=x y=y
+```
+
+**Implementation:**  Since [[Release 0.9.0 (Chocolate Banana Muffin)]]
+
+***
