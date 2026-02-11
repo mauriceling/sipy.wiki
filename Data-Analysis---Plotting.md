@@ -31,5 +31,4 @@ let df be dataframe x:x y:y
 plot boxplot dataframe data=df x=x y=y
 ```
 
-**Implementation:** 
-Since [[[Release 0.9.0 (Chocolate Banana Muffin)]]
+**Implementation:**  Since [[Release 0.9.0 (Chocolate Banana Muffin)]]
