@@ -13,6 +13,7 @@
       1. [describe](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Describe) (Describe the data)
       1. [mean](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Mean) (Calculate means of data)
       1. [normality](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Normality-Test) (Tests for normality)
+      1. [plot](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Plotting) (Functions for plotting graphs)
       1. [regress](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Regression) (Relationship between dependent and independent variables)
       1. [survival](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Survival) (Functions for survival analysis)
       1. [ttest](https://github.com/mauriceling/sipy/wiki/Data-Analysis---ttest) (Tests to compare means of 2 sets of observations)
