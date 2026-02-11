@@ -1,14 +1,14 @@
 **Overarching purpose:** Plotting graphs.
 
 The following means are implemented:
-1. [boxplot]
+1. [boxplot](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Plotting#boxplot)
 1. [hisplot]
 1. [scatterplot]
 
 ***
 
 ### boxplot
-**Purpose:** 
+**Purpose:** Generating boxplot using [Seaborn](https://seaborn.pydata.org/) 
 
 **Commands:** 
 * ```plot boxplot {dataframe|df|frame|table} <variable name> x=<column name> y=<column name>```
