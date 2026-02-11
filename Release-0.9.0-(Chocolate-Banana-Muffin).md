@@ -7,6 +7,14 @@ If you are on Mac OSX or Linux, you will need to have [R](https://www.r-project.
 
 The most important part of Release 0.9.0 (Chocolate Banana Muffin) is the implementation and release of [[SiPy Kernel for Jupyter Notebook / JupyterLab]].
 
+### Data Analysis
 * ```plot boxplot {dataframe|df|frame|table} <variable name> x=<column name> y=<column name>```
 * ```plot boxplot {dataframe|df|frame|table} data=<variable name> x=<column name> y=<column name>```
 * ```plot boxplot {dataframe|df|frame|table} data=<variable name> x=<column name> y=<column name> hue=<column name> palette=<palette name> ...```
+* ```plot histplot {list|series|tuple|vector} <variable name>```
+* ```plot histplot {list|series|tuple|vector} data=<variable name>```
+* ```plot histplot {list|series|tuple|vector} data=<variable name> bins=<int> kde=<bool> ...```
+* ```plot histplot {dataframe|df|frame|table} data=<variable name>.<column name> bins=<int> kde=<bool> ...```
+* ```plot scatterplot {dataframe|df|frame|table} <variable name> x=<column name> y=<column name>```
+* ```plot scatterplot {dataframe|df|frame|table} data=<variable name> x=<column name> y=<column name>```
+* ```plot scatterplot {dataframe|df|frame|table} data=<variable name> x=<column name> y=<column name> hue=<column name> size=<column name> palette=<palette name> ...```
