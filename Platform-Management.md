@@ -40,6 +40,7 @@ The following sets of commands are implemented:
 **Commands:**
 1. ```set {current_directory|cwd} <new current directory>``` to change current working directory. Implemented since [[Release 0.5.0 (Watermelon)]].
 1. ```set prompt <new prompt>``` to change prompt. Implemented since [[Release 0.5.0 (Watermelon)]].
+1. ```set timing {True|False}``` to time the command. Implemented since [[Release 0.9.0 (Chocolate Banana Muffin)]].
 1. ```set {separator|sep} <new separator>``` to change separator / delimiter. Implemented since [[Release 0.5.0 (Watermelon)]].
 
 ***
