@@ -2,6 +2,7 @@
 
 The following means are implemented:
 1. [boxplot](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Plotting#boxplot)
+1. [heatmap](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Plotting#heatmap)
 1. [histplot](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Plotting#histplot)
 1. [regplot](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Plotting#regplot)
 1. [scatterplot](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Plotting#scatterplot)
@@ -30,6 +31,30 @@ let x be list A,A,A,B,B,B
 let y be list 1,2,3,4,5,6
 let df be dataframe x:x y:y
 plot boxplot dataframe data=df x=x y=y
+```
+
+**Implementation:**  Since [[Release 0.9.0 (Chocolate Banana Muffin)]]
+
+***
+
+### boxplot
+**Purpose:** Generating correlation heatmap using [Seaborn](https://seaborn.pydata.org/) 
+
+**Commands:** 
+* ```plot heatmap {dataframe|df|frame|table} <variable name> x=<column name> y=<column name>```
+* ```plot heatmap {dataframe|df|frame|table} data=<variable name>```
+* ```plot heatmap {dataframe|df|frame|table} data=<variable name> ...```
+
+**Examples:**
+* Using non-keyword arguments
+```
+read excel surdata from data/survival_dataset.xlsx data
+plot heatmap dataframe surdata
+```
+* Using keyword arguments
+```
+read excel surdata from data/survival_dataset.xlsx data
+plot heatmap dataframe data=surdata
 ```
 
 **Implementation:**  Since [[Release 0.9.0 (Chocolate Banana Muffin)]]
