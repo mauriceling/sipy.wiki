@@ -15,6 +15,9 @@ The most important part of Release 0.9.0 (Chocolate Banana Muffin) is the implem
 * ```plot histplot {list|series|tuple|vector} data=<variable name>```
 * ```plot histplot {list|series|tuple|vector} data=<variable name> bins=<int> kde=<bool> ...```
 * ```plot histplot {dataframe|df|frame|table} data=<variable name>.<column name> bins=<int> kde=<bool> ...```
+* ```plot regplot {dataframe|df|frame|table} <variable name> x=<column name> y=<column name>```
+* ```plot regplot {dataframe|df|frame|table} data=<variable name> x=<column name> y=<column name>```
+* ```plot regplot {dataframe|df|frame|table} data=<variable name> x=<column name> y=<column name> order=<int> scatter=<bool> color=<color> ...```
 * ```plot scatterplot {dataframe|df|frame|table} <variable name> x=<column name> y=<column name>```
 * ```plot scatterplot {dataframe|df|frame|table} data=<variable name> x=<column name> y=<column name>```
 * ```plot scatterplot {dataframe|df|frame|table} data=<variable name> x=<column name> y=<column name> hue=<column name> size=<column name> palette=<palette name> ...```
