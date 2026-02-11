@@ -2,7 +2,7 @@
 
 The following means are implemented:
 1. [boxplot](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Plotting#boxplot)
-1. [hisplot]
+1. [histplot](https://github.com/mauriceling/sipy/wiki/Data-Analysis---Plotting#histplot)
 1. [scatterplot]
 
 ***
@@ -29,6 +29,40 @@ let x be list A,A,A,B,B,B
 let y be list 1,2,3,4,5,6
 let df be dataframe x:x y:y
 plot boxplot dataframe data=df x=x y=y
+```
+
+**Implementation:**  Since [[Release 0.9.0 (Chocolate Banana Muffin)]]
+
+***
+
+### histplot
+**Purpose:** Generating histogram using [Seaborn](https://seaborn.pydata.org/) 
+
+**Commands:** 
+* ```plot histplot {list|series|tuple|vector} <variable name>```
+* ```plot histplot {list|series|tuple|vector} data=<variable name>```
+* ```plot histplot {list|series|tuple|vector} data=<variable name> bins=<int> kde=<bool> ...```
+* ```plot histplot {dataframe|df|frame|table} data=<variable name>.<column name> bins=<int> kde=<bool> ...```
+
+**Examples:**
+* Using non-keyword arguments (for list)
+```
+let x be list 1,2,3,4,5,6,7,8,9
+plot histplot list x
+```
+* Using keyword arguments (for list)
+```
+let x be list 1,2,3,4,5,6,7,8,9
+plot histplot list data=x
+plot histplot list data=x bins=20 kde=true
+```
+* Using keyword arguments (for data frame)
+```
+let x be list 1,2,3,4,5
+let y be list 2,3,4,5,6
+let df be dataframe x:x y:y
+plot histplot dataframe data=df.x
+plot histplot dataframe data=df.y bins=10 kde=true
 ```
 
 **Implementation:**  Since [[Release 0.9.0 (Chocolate Banana Muffin)]]
