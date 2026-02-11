@@ -11,6 +11,9 @@ The most important part of Release 0.9.0 (Chocolate Banana Muffin) is the implem
 * ```plot boxplot {dataframe|df|frame|table} <variable name> x=<column name> y=<column name>```
 * ```plot boxplot {dataframe|df|frame|table} data=<variable name> x=<column name> y=<column name>```
 * ```plot boxplot {dataframe|df|frame|table} data=<variable name> x=<column name> y=<column name> hue=<column name> palette=<palette name> ...```
+* ```plot heatmap {dataframe|df|frame|table} <variable name> x=<column name> y=<column name>```
+* ```plot heatmap {dataframe|df|frame|table} data=<variable name>```
+* ```plot heatmap {dataframe|df|frame|table} data=<variable name> ...```
 * ```plot histplot {list|series|tuple|vector} <variable name>```
 * ```plot histplot {list|series|tuple|vector} data=<variable name>```
 * ```plot histplot {list|series|tuple|vector} data=<variable name> bins=<int> kde=<bool> ...```
