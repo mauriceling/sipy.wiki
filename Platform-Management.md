@@ -57,6 +57,7 @@ The following sets of commands are implemented:
 1. ```show {item|i} <history number>``` to show a specific command in history and its corresponding results. Implemented since [[Release 0.1.0 (Giant Turtle)]].
 1. ```show {modules|mod|m}``` to show the list of available modules. Implemented since [[Release 0.1.0 (Giant Turtle)]].
 1. ```show {result|r}``` to show all the results from command execution. Implemented since [[Release 0.1.0 (Giant Turtle)]].
+1. ```show {timestamp|ts|t}``` to show timestamps of operations. Implemented since [[Release 0.9.0 (Chocolate Banana Muffin)]].
 
 ***
 
