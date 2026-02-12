@@ -26,5 +26,6 @@ The most important part of Release 0.9.0 (Chocolate Banana Muffin) is the implem
 * ```plot scatterplot {dataframe|df|frame|table} data=<variable name> x=<column name> y=<column name> hue=<column name> size=<column name> palette=<palette name> ...```
 
 ### Data Analysis
+* ```environment execlog path=<file path of saved environment> format=<format>```
 * ```set timing {True|False}```
 * ```show {timestamp|ts|t}```
