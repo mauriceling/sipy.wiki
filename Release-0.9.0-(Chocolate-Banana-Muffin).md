@@ -27,3 +27,4 @@ The most important part of Release 0.9.0 (Chocolate Banana Muffin) is the implem
 
 ### Data Analysis
 * ```set timing {True|False}```
+* ```show {timestamp|ts|t}```
