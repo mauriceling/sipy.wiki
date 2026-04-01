@@ -1,4 +1,4 @@
-Release 0.9.0 (Chocolate Banana Muffin), dated xxx.
+Release 0.9.0 (Chocolate Banana Muffin), dated 01 April 2026.
 
 * [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.9.0.zip)
 * [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.9.0)
