@@ -56,6 +56,6 @@ If you don't see any errors, **CONGRATULATIONS and lets have a drink**.
 
 1. Go to SiPy release page - https://github.com/mauriceling/sipy/releases
 1. Find the latest release (assuming that the latest release is v0.10.0), click on the corresponding "Assets".
-1. Download the corresponding `Portable-SiPy-<version>.zip`; for example, `Portable-SiPy-0-10-0.zip`.
+1. Download the corresponding `Portable-SiPy-<version>.zip`; for example, `Portable-SiPy-0.10.0.zip`.
 1. Unzip into a new folder.
 1. Double-click on `sipy-CLI.bat` or `sipy_jupyter.bat` to launch SiPy command line version or SiPy in JupyterLab / Jupyter Notebook, respectively.
