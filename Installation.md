@@ -3,7 +3,8 @@ Welcome and thank you for choosing SiPy. We hope that you will have a pleasant j
 Before we start, you will need to install SiPy. There are 2 methods for installing Sipy:
 
 * [Installation by Forking](#Installation-by-Forking) - Preferred method as it is more thorough but it takes more steps. You will need this if you intend to develop for SiPy; such as, writing new plugins. This will require you to install [Anaconda distribution of Python](https://www.anaconda.com/download).
-* [No Installation Method](#No-Installation-Method) - Results in much slower startup but you do not need a Python installation; hence, useful for purely end-users. **The last version for this method is [Release 0.5.0 (Watermelon)](https://github.com/mauriceling/sipy/wiki/Release-0.5.0-%28Watermelon%29).**
+* [No Installation Method 1 (Deprecated)](#No-Installation-Method-1) - Results in much slower startup but you do not need a Python installation; hence, useful for purely end-users. **The last version for this method is [Release 0.5.0 (Watermelon)](https://github.com/mauriceling/sipy/wiki/Release-0.5.0-%28Watermelon%29).**
+* [No Installation Method 2 (Portable SiPy)](#No-Installation-Method-2) - A portable version of Python for Windows is included; hence, you do not need a Python installation if you are using Windows. Therefore, this is useful for purely end-users on Windows platform. This method is only available from [Release 0.10.0 (Mulberry Honey Gose)](https://github.com/mauriceling/sipy/wiki/Release-0.10.0-%28Mulberry-Honey-Gose%29).
 
 ***
 
@@ -34,7 +35,7 @@ If you don't see any errors, **CONGRATULATIONS and lets have a drink**.
 
 ***
 
-# <a name="No-Installation-Method">No Installation Method</a>
+# <a name="No-Installation-Method-1">No Installation Method #1 (Deprecated)</a>
 
 **The last version for this method is [Release 0.5.0 (Watermelon)](https://github.com/mauriceling/sipy/wiki/Release-0.5.0-%28Watermelon%29).**
 
@@ -46,3 +47,15 @@ If you don't see any errors, **CONGRATULATIONS and lets have a drink**.
     1. `sipy.zip` if you want both Windows GUI and command line applications.
 1. Unzip `sipy.zip` into a new folder if you have downloaded it.
 1. Double-click on `sipy_CLI.exe` or `sipy.exe` to launch SiPy command line version or SiPy GUI version, respectively.
+
+***
+
+# <a name="No-Installation-Method-2">No Installation Method #2 (Portable SiPy)</a>
+
+**This method is only available from [Release 0.10.0 (Mulberry Honey Gose)](https://github.com/mauriceling/sipy/wiki/Release-0.10.0-%28Mulberry-Honey-Gose%29) and only for Windows users.**
+
+1. Go to SiPy release page - https://github.com/mauriceling/sipy/releases
+1. Find the latest release (assuming that the latest release is v0.10.0), click on the corresponding "Assets".
+1. Download the corresponding `Portable-SiPy-<version>.zip`; for example, `Portable-SiPy-0-10-0.zip`.
+1. Unzip into a new folder.
+1. Double-click on `sipy-CLI.bat` or `sipy_jupyter.bat` to launch SiPy command line version or SiPy in JupyterLab / Jupyter Notebook, respectively.
