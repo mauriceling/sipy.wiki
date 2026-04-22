@@ -1,4 +1,6 @@
-Before running SiPy, [[installation]] must be completed. Only then, you can activate the required Python Virtual Environment. I named this SiPy-specific Python Virtual Environment as "sipy"; hence, I will use [Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) ```activate``` command to activate sipy environment as ```activate sipy```. After which, I navigate to my SiPy folder before launching SiPy with ```python sipy.py``` command.
+This section is only applicable if you are running SiPy after [Installation by Forking](https://github.com/mauriceling/sipy/wiki/Installation#installation-by-forking). 
+
+Before running SiPy, [Installation by Forking](https://github.com/mauriceling/sipy/wiki/Installation#installation-by-forking) must be completed. Only then, you can activate the required Python Virtual Environment. I named this SiPy-specific Python Virtual Environment as "sipy"; hence, I will use [Conda](https://docs.conda.io/projects/conda/en/latest/user-guide/tasks/manage-environments.html) ```activate``` command to activate sipy environment as ```activate sipy```. After which, I navigate to my SiPy folder before launching SiPy with ```python sipy.py``` command.
 
 The series of steps is demonstrated here:
 
