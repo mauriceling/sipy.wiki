@@ -4,7 +4,7 @@ Before we start, you will need to install SiPy. There are 2 methods for installi
 
 * [Installation by Forking](#Installation-by-Forking) - Preferred method as it is more thorough but it takes more steps. You will need this if you intend to develop for SiPy; such as, writing new plugins. This will require you to install [Anaconda distribution of Python](https://www.anaconda.com/download).
 * [No Installation Method 1 (Deprecated)](#No-Installation-Method-1) - Results in much slower startup but you do not need a Python installation; hence, useful for purely end-users. **The last version for this method is [Release 0.5.0 (Watermelon)](https://github.com/mauriceling/sipy/wiki/Release-0.5.0-%28Watermelon%29).**
-* [No Installation Method 2 (Portable SiPy)](#No-Installation-Method-2) - A portable version of Python for Windows is included; hence, you do not need a Python installation if you are using Windows. Therefore, this is useful for purely end-users on Windows platform. This method is only available from [Release 0.10.0 (Mulberry Honey Gose)](https://github.com/mauriceling/sipy/wiki/Release-0.10.0-%28Mulberry-Honey-Gose%29).
+* [No Installation Method 2 (Portable SiPy)](#No-Installation-Method-2) - A portable version of Python for Windows is included; hence, you do not need a Python installation if you are using Windows. Therefore, this is useful for purely end-users on Windows platform. **This method is only available from [Release 0.10.0 (Mulberry Honey Gose)](https://github.com/mauriceling/sipy/wiki/Release-0.10.0-%28Mulberry-Honey-Gose%29).**
 
 ***
 
