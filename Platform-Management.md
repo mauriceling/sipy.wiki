@@ -3,6 +3,7 @@ Overarching purpose: Operations / commands to view / change the behaviour of SiP
 The following sets of commands are implemented:
 1. [environment](https://github.com/mauriceling/sipy/wiki/Platform-Management#environment)
 1. [execute](https://github.com/mauriceling/sipy/wiki/Platform-Management#execute)
+1. [log](https://github.com/mauriceling/sipy/wiki/Platform-Management#log)
 1. [set](https://github.com/mauriceling/sipy/wiki/Platform-Management#set)
 1. [show](https://github.com/mauriceling/sipy/wiki/Platform-Management#show)
 1. [systest](https://github.com/mauriceling/sipy/wiki/Platform-Management#systest)
@@ -32,6 +33,10 @@ The following sets of commands are implemented:
 1. ```execute python <script path> {keyword parameters to the script file}``` to execute an Python script. For example, ```execute python example_scripts\python_lm.py inputfile=example_scripts\lm_data.csv response=yN predictors="x1,x2,x3,x4,x5"```. Implemented since [[Release 0.8.0 (Mango Yoghurt Cake)]].
 1. ```execute shell command=<command to execute>``` to execute a shell command. For example, ```execute shell command="dir /p | findstr "sipy*""```. Implemented since [[Release 0.8.0 (Mango Yoghurt Cake)]].
 1. ```.<command to execute>``` is a syntactic shortcut to execute a shell command. For example, ```.dir /p | findstr "sipy*"```. Implemented since [[Release 0.8.0 (Mango Yoghurt Cake)]].
+
+***
+
+### Log
 
 ***
 
