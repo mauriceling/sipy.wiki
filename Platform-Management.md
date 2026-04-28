@@ -37,6 +37,9 @@ The following sets of commands are implemented:
 ***
 
 ### Log
+**Purpose:** Functions for processing execution log files.
+
+**Commands:**
 
 ***
 
