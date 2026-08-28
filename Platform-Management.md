@@ -40,11 +40,11 @@ The following sets of commands are implemented:
 **Purpose:** Functions for processing execution log files.
 
 **Commands:**
-1. ```log compare_system name=<name of log file>``` to compare the current system to the system recorded in the log file.
-1. ```log compare_result name=<name of log file>``` to extract the commands from the log file, re-execute, and compare the results of each command execution to that in the log file.
-1. ```log extract_history name=<name of log file>``` to extract the commands from the log file.
-1. ```log read name=<name of log file>``` to read the log file.
-1. ```log save name=<name to save to> format=<format to save as>``` to save current session history into the log file.
+1. ```log compare_system name=<name of log file>``` to compare the current system to the system recorded in the log file. Implemented since [[Release 0.11.0 (Long Island Peach Tea)]].
+1. ```log compare_result name=<name of log file>``` to extract the commands from the log file, re-execute, and compare the results of each command execution to that in the log file. Implemented since [[Release 0.11.0 (Long Island Peach Tea)]].
+1. ```log extract_history name=<name of log file>``` to extract the commands from the log file. Implemented since [[Release 0.11.0 (Long Island Peach Tea)]].
+1. ```log read name=<name of log file>``` to read the log file. Implemented since [[Release 0.11.0 (Long Island Peach Tea)]].
+1. ```log save name=<name to save to> format=<format to save as>``` to save current session history into the log file. Implemented since [[Release 0.11.0 (Long Island Peach Tea)]].
 ***
 
 ### Set
