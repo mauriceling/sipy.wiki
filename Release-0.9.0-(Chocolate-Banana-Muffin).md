@@ -7,6 +7,8 @@ If you are on Mac OSX or Linux, you will need to have [R](https://www.r-project.
 
 The most important part of Release 0.9.0 (Chocolate Banana Muffin) is the implementation and release of [[SiPy Kernel for Jupyter Notebook / JupyterLab]].
 
+**Reference:** Ambel, W, Ling, MHT. 2026. [SiPy Kernel for Jupyter](https://github.com/mauriceling/mauriceling.github.io/wiki/SiPy-Kernel-for-Jupyter). Medical - Clinical - Research 2(3):59-65.
+
 ### Data Analysis
 * ```plot boxplot {dataframe|df|frame|table} <variable name> x=<column name> y=<column name>```
 * ```plot boxplot {dataframe|df|frame|table} data=<variable name> x=<column name> y=<column name>```
