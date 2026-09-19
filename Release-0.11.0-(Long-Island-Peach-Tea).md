@@ -1,4 +1,4 @@
-Release 0.11.0 (Long Island Peach Tea), dated xxx.
+Release 0.11.0 (Long Island Peach Tea), dated 20 September 2026.
 
 * [Source code (zip)](https://github.com/mauriceling/sipy/archive/refs/tags/v0.11.0.zip)
 * [Release Page](https://github.com/mauriceling/sipy/releases/tag/v0.11.0)
