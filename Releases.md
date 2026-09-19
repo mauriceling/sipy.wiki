@@ -1,4 +1,4 @@
-1. [[Release 0.11.0 (Long Island Peach Tea)]]
+1. [[Release 0.11.0 (Long Island Peach Tea)]] dated 20 September 2026
 1. [[Release 0.10.0 (Mulberry Honey Gose)]] dated 25 April 2026
 1. [[Release 0.9.0 (Chocolate Banana Muffin)]] dated on 01 April 2026
 1. [[Release 0.8.0 (Mango Yoghurt Cake)]] dated on 09 January 2026
